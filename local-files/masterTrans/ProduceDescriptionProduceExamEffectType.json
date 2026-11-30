@@ -1,0 +1,344 @@
+{
+  "rules": {
+    "primaryKeys": [
+      "type"
+    ]
+  },
+  "data": [
+    {
+      "type": "ProduceExamEffectType_ExamLesson",
+      "name": "Param",
+      "swapName": "Param"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamParameterBuff",
+      "name": "Kondisi Prima",
+      "swapName": "Kondisi Prima"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamBlock",
+      "name": "Genki",
+      "swapName": "Genki"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardDraw",
+      "name": "Draw Skill Card",
+      "swapName": "Draw Skill Card"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaConsumptionDown",
+      "name": "Pengurangan Biaya Stamina",
+      "swapName": "Pengurangan Biaya Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardCreateId",
+      "name": "Buat Kartu",
+      "swapName": "Buat Kartu"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaReduceFix",
+      "name": "Konsumsi Stamina",
+      "swapName": "Konsumsi Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonBuff",
+      "name": "Fokus",
+      "swapName": "Fokus"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardUpgrade",
+      "name": "Perkuat saat Lesson",
+      "swapName": "Perkuat saat Ujian · Stage"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamPlayableValueAdd",
+      "name": "Batas Penggunaan Skill Card",
+      "swapName": "Batas Penggunaan Skill Card"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonBuffMultiple",
+      "name": "Penguatan Fokus",
+      "swapName": "Penguatan Fokus"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardStaminaConsumptionChange",
+      "name": "Perubahan Konsumsi Stamina",
+      "swapName": "Perubahan Konsumsi Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamBlockRestriction",
+      "name": "Peningkatan Genki Dinonaktifkan",
+      "swapName": "Peningkatan Genki Dinonaktifkan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStatusEnchant",
+      "name": "Efek Berkelanjutan",
+      "swapName": "Efek Berkelanjutan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardStaminaConsumptionDownSpecify",
+      "name": "Konsumsi Stamina Turun",
+      "swapName": "Konsumsi Stamina Turun"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaDamage",
+      "name": "Pengurangan Stamina",
+      "swapName": "Pengurangan Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaRecoverFix",
+      "name": "Pemulihan Stamina",
+      "swapName": "Pemulihan Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonFix",
+      "name": "Param Tetap",
+      "swapName": "Param Tetap"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardDuplicate",
+      "name": "Salin",
+      "swapName": "Salin"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamReview",
+      "name": "Kesan Baik",
+      "swapName": "Kesan Baik"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardSearchEffectPlayCountBuff",
+      "name": "Pemicu Tambahan Skill Card",
+      "swapName": "Pemicu Tambahan Skill Card"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonValueMultiple",
+      "name": "Peningkatan Bonus Param",
+      "swapName": "Peningkatan Bonus Param"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamCardPlayAggressive",
+      "name": "Motivasi",
+      "swapName": "Motivasi"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamConcentration",
+      "name": "Confidence",
+      "swapName": "Confidence"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamPreservation",
+      "name": "Konservasi",
+      "swapName": "Konservasi"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamFullPower",
+      "name": "Full Power",
+      "swapName": "Full Power"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStanceReset",
+      "name": "Pembatalan Stance",
+      "swapName": "Pembatalan Stance"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamFullPowerPoint",
+      "name": "Poin Full Power",
+      "swapName": "Poin Full Power"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamFullPowerPointReduce",
+      "name": "Pengurangan Poin Full Power",
+      "swapName": "Pengurangan Poin Full Power"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamSearchPlayCardStaminaConsumptionChange",
+      "name": "Perubahan Konsumsi Stamina",
+      "swapName": "Perubahan Konsumsi Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamUplifting",
+      "name": "Euforia",
+      "swapName": "Euforia"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamExtraTurn",
+      "name": "Turn Tambahan",
+      "swapName": "Turn Tambahan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamAntiDebuff",
+      "name": "Debuff Dinonaktifkan",
+      "swapName": "Debuff Dinonaktifkan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaConsumptionAdd",
+      "name": "Peningkatan Biaya Stamina",
+      "swapName": "Peningkatan Biaya Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamBlockAddDown",
+      "name": "Kecemasan",
+      "swapName": "Kecemasan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamBlockAddDownRestriction",
+      "name": "Kecemasan Dinonaktifkan",
+      "swapName": "Kecemasan Dinonaktifkan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaRecoverAdd",
+      "name": "Efek Pemulihan Stamina Naik",
+      "swapName": "Efek Pemulihan Stamina Naik"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaReduceChange",
+      "name": "Pengurangan Biaya Stamina",
+      "swapName": "Pengurangan Biaya Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamPanic",
+      "name": "Panik",
+      "swapName": "Panik"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonChangeSpecifyLessThan",
+      "name": "Perubahan Kenaikan Param",
+      "swapName": "Perubahan Kenaikan Param"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamHandHold",
+      "name": "Hold Hand",
+      "swapName": "Hold Hand"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaConsumptionAddFix",
+      "name": "Tambahan Biaya Stamina",
+      "swapName": "Tambahan Biaya Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaConsumptionAddDown",
+      "name": "Efek Biaya Stamina 2x Turun",
+      "swapName": "Efek Biaya Stamina 2x Turun"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaRecoverRestriction",
+      "name": "Pemulihan Stamina Dinonaktifkan",
+      "swapName": "Pemulihan Stamina Dinonaktifkan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaConsumptionDownAdd",
+      "name": "Efek Hemat Stamina Naik",
+      "swapName": "Efek Hemat Stamina Naik"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGetCardUpgrade",
+      "name": "Buat & Perkuat",
+      "swapName": "Buat & Perkuat"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamStaminaConsumptionDownFix",
+      "name": "Pengurangan Biaya Stamina",
+      "swapName": "Pengurangan Biaya Stamina"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamHandGraveCountCardDraw",
+      "name": "Ganti Kartu di Hand",
+      "swapName": "Ganti Kartu di Hand"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamEffectTimer",
+      "name": "Efek Tertunda",
+      "swapName": "Efek Tertunda"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickLessonDebuff",
+      "name": "Ketegangan",
+      "swapName": "Ketegangan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickParameterDebuff",
+      "name": "Kondisi Buruk",
+      "swapName": "Kondisi Buruk"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickSleepy",
+      "name": "Pemalu",
+      "swapName": "Pemalu"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickEnthusiastic",
+      "name": "Antusiasme",
+      "swapName": "Antusiasme"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickPlayCardLimit",
+      "name": "Tidak Bisa Digunakan",
+      "swapName": "Tidak Bisa Digunakan"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickSlump",
+      "name": "Slump",
+      "swapName": "Slump"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamGimmickStartTurnCardDrawDown",
+      "name": "Pengurangan Kartu di Hand",
+      "swapName": "Pengurangan Kartu di Hand"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamBlockFix",
+      "name": "Genki Tetap",
+      "swapName": "Genki Tetap"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonChangeSpecifyMoreThan",
+      "name": "Lengah",
+      "swapName": "Lengah"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamParameterBuffMultiplePerTurn",
+      "name": "Kondisi Puncak",
+      "swapName": "Kondisi Puncak"
+    },
+    {
+      "type": "ProduceExamEffectType_StanceLock",
+      "name": "Stance Tetap",
+      "swapName": "Stance Tetap"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamDebuffRecover",
+      "name": "Pulihkan Efek Negatif",
+      "swapName": "Pulihkan Efek Negatif"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamReviewReduce",
+      "name": "Pengurangan Kesan Baik",
+      "swapName": "Pengurangan Kesan Baik"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamAggressiveReduce",
+      "name": "Pengurangan Motivasi",
+      "swapName": "Pengurangan Motivasi"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonBuffReduce",
+      "name": "Pengurangan Fokus",
+      "swapName": "Pengurangan Fokus"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamParameterBuffReduce",
+      "name": "Pengurangan Kondisi Prima",
+      "swapName": "Pengurangan Kondisi Prima"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamLessonValueMultipleDown",
+      "name": "Pengurangan Kenaikan Param",
+      "swapName": "Pengurangan Kenaikan Param"
+    },
+    {
+      "type": "ProduceExamEffectType_ExamAddGrowEffect",
+      "name": "Efek Pertumbuhan",
+      "swapName": "Efek Pertumbuhan"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "rules": {
+    "primaryKeys": [
+      "type"
+    ]
+  },
+  "data": [
+    {
+      "type": "ProduceCardGrowEffectType_LessonAdd",
+      "name": "Nilai Param naik",
+      "produceCardCustomizeTemplate": "Param+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_LessonReduce",
+      "name": "Nilai Param turun",
+      "produceCardCustomizeTemplate": "Param-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_LessonCountAdd",
+      "name": "Jumlah perolehan Param naik",
+      "produceCardCustomizeTemplate": "Jumlah Param+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_LessonCountReduce",
+      "name": "Jumlah perolehan Param turun",
+      "produceCardCustomizeTemplate": "Jumlah Param-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_BlockAdd",
+      "name": "Nilai Genki naik",
+      "produceCardCustomizeTemplate": "Genki+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_BlockReduce",
+      "name": "Nilai Genki turun",
+      "produceCardCustomizeTemplate": "Genki-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_FullPowerPointAdd",
+      "name": "Poin Full Power naik",
+      "produceCardCustomizeTemplate": "Poin Full Power+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_FullPowerPointReduce",
+      "name": "Poin Full Power turun",
+      "produceCardCustomizeTemplate": "Poin Full Power-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CostBuffReduce",
+      "name": "Biaya Status Buff turun",
+      "produceCardCustomizeTemplate": "Biaya Buff-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CostBuffAdd",
+      "name": "Biaya Status Buff naik",
+      "produceCardCustomizeTemplate": "Biaya Buff+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CostReduce",
+      "name": "Pengurangan Biaya",
+      "produceCardCustomizeTemplate": "Biaya-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CostAdd",
+      "name": "Peningkatan Biaya",
+      "produceCardCustomizeTemplate": "Biaya+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CostPenetrateReduce",
+      "name": "Biaya Stamina turun",
+      "produceCardCustomizeTemplate": "Biaya Stamina-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CostPenetrateAdd",
+      "name": "Biaya Stamina naik",
+      "produceCardCustomizeTemplate": "Biaya Stamina+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_ParameterBuffTurnAdd",
+      "name": "Nilai Kondisi Prima naik",
+      "produceCardCustomizeTemplate": "Prima+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_ParameterBuffTurnReduce",
+      "name": "Nilai Kondisi Prima turun",
+      "produceCardCustomizeTemplate": "Prima-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_LessonBuffAdd",
+      "name": "Nilai Fokus naik",
+      "produceCardCustomizeTemplate": "Fokus+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_LessonBuffReduce",
+      "name": "Nilai Fokus turun",
+      "produceCardCustomizeTemplate": "Fokus-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_ReviewAdd",
+      "name": "Nilai Kesan Baik naik",
+      "produceCardCustomizeTemplate": "Kesan+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_ReviewReduce",
+      "name": "Nilai Kesan Baik turun",
+      "produceCardCustomizeTemplate": "Kesan-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_AggressiveAdd",
+      "name": "Nilai Motivasi naik",
+      "produceCardCustomizeTemplate": "Motivasi+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_AggressiveReduce",
+      "name": "Nilai Motivasi turun",
+      "produceCardCustomizeTemplate": "Motivasi-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CardDrawAdd",
+      "name": "Jumlah Draw naik",
+      "produceCardCustomizeTemplate": "Draw+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CardDrawReduce",
+      "name": "Jumlah Draw turun",
+      "produceCardCustomizeTemplate": "Draw-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_ParameterBuffMultiplePerTurnAdd",
+      "name": "Nilai Kondisi Puncak naik",
+      "produceCardCustomizeTemplate": "Puncak+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_ParameterBuffMultiplePerTurnReduce",
+      "name": "Nilai Kondisi Puncak turun",
+      "produceCardCustomizeTemplate": "Puncak-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnAdd",
+      "name": "Diskon Biaya Stamina 50% naik",
+      "produceCardCustomizeTemplate": "Hemat Stamina+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnReduce",
+      "name": "Diskon Biaya Stamina 50% turun",
+      "produceCardCustomizeTemplate": "Hemat Stamina-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnAdd",
+      "name": "Penalti Biaya Stamina 2x turun",
+      "produceCardCustomizeTemplate": "Penalti Stamina+"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnReduce",
+      "name": "Penalti Biaya Stamina 2x naik",
+      "produceCardCustomizeTemplate": "Penalti Stamina-"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_EffectAdd",
+      "name": "Tambah Efek",
+      "produceCardCustomizeTemplate": "Tambah Efek"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_EffectDelete",
+      "name": "Hapus Efek",
+      "produceCardCustomizeTemplate": "Hapus Efek"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_EffectChange",
+      "name": "Ganti Efek",
+      "produceCardCustomizeTemplate": "Ubah Efek"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_CardStatusEnchantChange",
+      "name": "Ganti Efek Pertumbuhan",
+      "produceCardCustomizeTemplate": "Ubah Pertumbuhan"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_PlayTriggerChange",
+      "name": "Ganti Syarat Penggunaan",
+      "produceCardCustomizeTemplate": "Ubah Syarat"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_PlayEffectTriggerChange",
+      "name": "Ganti Syarat Pemicu Efek",
+      "produceCardCustomizeTemplate": "Ubah Syarat"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_PlayMovePositionTypeChange",
+      "name": "Ubah Tujuan Setelah Dipakai",
+      "produceCardCustomizeTemplate": "Ubah Tujuan"
+    },
+    {
+      "type": "ProduceCardGrowEffectType_InitialAdd",
+      "name": "Efek Awal di Hand",
+      "produceCardCustomizeTemplate": "Awal di Hand"
+    }
+  ]
+}

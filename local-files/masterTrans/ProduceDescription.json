@@ -1,0 +1,794 @@
+{
+  "rules": {
+    "primaryKeys": [
+      "id"
+    ]
+  },
+  "data": [
+    {
+      "id": "Convert_001",
+      "name": "Lesson",
+      "swapName": "Turn"
+    },
+    {
+      "id": "Convert_002",
+      "name": "Lesson",
+      "swapName": "Ujian · Stage"
+    },
+    {
+      "id": "Convert_ConditionThreshold",
+      "name": "Lesson CLEAR",
+      "swapName": "Skor"
+    },
+    {
+      "id": "Convert_ConditionThreshold_NotClear",
+      "name": "Lesson Belum CLEAR",
+      "swapName": "Skor 999 ke bawah"
+    },
+    {
+      "id": "Convert_ConditionThreshold_Value_100",
+      "name": "10%",
+      "swapName": "100"
+    },
+    {
+      "id": "Convert_ConditionThreshold_Value_1000",
+      "name": "100%",
+      "swapName": "1000"
+    },
+    {
+      "id": "Convert_ConditionThreshold_Value_300",
+      "name": "30%",
+      "swapName": "300"
+    },
+    {
+      "id": "Convert_ConditionThreshold_Value_500",
+      "name": "50%",
+      "swapName": "500"
+    },
+    {
+      "id": "Convert_StepLessonType_DanceLesson",
+      "name": "【Khusus Lesson/Turn Dance】",
+      "swapName": "Jika Turn Dance, "
+    },
+    {
+      "id": "Convert_StepLessonType_SpLesson",
+      "name": "【Khusus SP Lesson】",
+      "swapName": "【Khusus SP Lesson】"
+    },
+    {
+      "id": "Convert_StepLessonType_VisualLesson",
+      "name": "【Khusus Lesson/Turn Visual】",
+      "swapName": "Jika Turn Visual, "
+    },
+    {
+      "id": "Convert_StepLessonType_VocalLesson",
+      "name": "【Khusus Lesson/Turn Vocal】",
+      "swapName": "Jika Turn Vocal, "
+    },
+    {
+      "id": "Label_ActiveSkillCard",
+      "name": "Skill Card Aktif",
+      "swapName": ""
+    },
+    {
+      "id": "Label_AggressiveAdd",
+      "name": "Nilai Motivasi naik",
+      "swapName": "Nilai Motivasi naik"
+    },
+    {
+      "id": "Label_AggressiveReduce",
+      "name": "Nilai Motivasi turun",
+      "swapName": "Nilai Motivasi turun"
+    },
+    {
+      "id": "Label_AuditionNpcEnhance",
+      "name": "Skor lawan naik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_BlockAdd",
+      "name": "Nilai Genki naik",
+      "swapName": "Nilai Genki naik"
+    },
+    {
+      "id": "Label_BlockReduce",
+      "name": "Nilai Genki turun",
+      "swapName": "Nilai Genki turun"
+    },
+    {
+      "id": "Label_CardDrawAdd",
+      "name": "Jumlah Draw naik",
+      "swapName": "Jumlah Draw naik"
+    },
+    {
+      "id": "Label_CardDrawReduce",
+      "name": "Jumlah Draw turun",
+      "swapName": "Jumlah Draw turun"
+    },
+    {
+      "id": "Label_CardStatusEnchantChange",
+      "name": "Ganti Efek Pertumbuhan",
+      "swapName": "Ganti Efek Pertumbuhan"
+    },
+    {
+      "id": "Label_CostAdd",
+      "name": "Peningkatan Biaya",
+      "swapName": "Peningkatan Biaya"
+    },
+    {
+      "id": "Label_CostBuffAdd",
+      "name": "Biaya Status Buff naik",
+      "swapName": "Biaya Status Buff naik"
+    },
+    {
+      "id": "Label_CostBuffReduce",
+      "name": "Biaya Status Buff turun",
+      "swapName": "Biaya Status Buff turun"
+    },
+    {
+      "id": "Label_CostPenetrateAdd",
+      "name": "Biaya Stamina naik",
+      "swapName": "Biaya Stamina naik"
+    },
+    {
+      "id": "Label_CostPenetrateReduce",
+      "name": "Biaya Stamina turun",
+      "swapName": "Biaya Stamina turun"
+    },
+    {
+      "id": "Label_CostReduce",
+      "name": "Pengurangan Biaya",
+      "swapName": "Pengurangan Biaya"
+    },
+    {
+      "id": "Label_EffectAdd",
+      "name": "Tambah Efek",
+      "swapName": "Tambah Efek"
+    },
+    {
+      "id": "Label_EffectChange",
+      "name": "Ganti Efek",
+      "swapName": "Ganti Efek"
+    },
+    {
+      "id": "Label_EffectDelete",
+      "name": "Hapus Efek",
+      "swapName": "Hapus Efek"
+    },
+    {
+      "id": "Label_ExamAddGrowEffect",
+      "name": "Efek Pertumbuhan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamAggressiveReduce",
+      "name": "Pengurangan Motivasi",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamAntiDebuff",
+      "name": "Debuff Dinonaktifkan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamBlock",
+      "name": "Genki",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamBlockAddDown",
+      "name": "Kecemasan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamBlockAddDownRestriction",
+      "name": "Kecemasan Dinonaktifkan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamBlockFix",
+      "name": "Genki Tetap",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamBlockRestriction",
+      "name": "Peningkatan Genki Dinonaktifkan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardCreateId",
+      "name": "Buat Kartu",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardDraw",
+      "name": "Draw Skill Card",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardDuplicate",
+      "name": "Salin",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardPlayAggressive_Exam",
+      "name": "Motivasi",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardPlayAggressive_Produce",
+      "name": "Motivasi",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardSearchEffectPlayCountBuff",
+      "name": "Pemicu Tambahan Skill Card",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardSearchEffectPlayCountBuff_Produce",
+      "name": "Pemicu Tambahan Skill Card",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardStaminaConsumptionChange",
+      "name": "Perubahan Konsumsi Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardStaminaConsumptionDownSpecify",
+      "name": "Konsumsi Stamina Turun",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamCardUpgrade",
+      "name": "Perkuat saat Lesson",
+      "swapName": "Perkuat saat Ujian · Stage"
+    },
+    {
+      "id": "Label_ExamConcentration_Exam",
+      "name": "Confidence",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamConcentration_Produce",
+      "name": "Confidence",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamDebuffRecover",
+      "name": "Pulihkan Efek Negatif",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamEffectTimer",
+      "name": "Efek Tertunda",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamExtraTurn",
+      "name": "Turn Tambahan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamFullPower",
+      "name": "Full Power",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamFullPowerPoint",
+      "name": "Poin Full Power",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamFullPowerPointReduce",
+      "name": "Pengurangan Poin Full Power",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGetCardUpgrade",
+      "name": "Buat & Perkuat",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickEnthusiastic_Exam",
+      "name": "Antusiasme",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickEnthusiastic_Produce",
+      "name": "Antusiasme",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickLessonDebuff_Exam",
+      "name": "Ketegangan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickLessonDebuff_Produce",
+      "name": "Ketegangan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickParameterDebuff",
+      "name": "Kondisi Buruk",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickPlayCardLimit",
+      "name": "Tidak Bisa Digunakan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickSleepy_Exam",
+      "name": "Pemalu",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickSleepy_Produce",
+      "name": "Pemalu",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickSlump",
+      "name": "Slump",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickStartTurnCardDrawDown_Exam",
+      "name": "Pengurangan Kartu di Hand",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickStartTurnCardDrawDown_Produce",
+      "name": "Pengurangan Kartu di Hand",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickTiredFix_Exam",
+      "name": "Lelah",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamGimmickTiredFix_Produce",
+      "name": "Lelah",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamHandGraveCountCardDraw",
+      "name": "Ganti Kartu di Hand",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamHandHold",
+      "name": "Hold Hand",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamLesson",
+      "name": "Param",
+      "swapName": "Param"
+    },
+    {
+      "id": "Label_ExamLessonBuffMultiple",
+      "name": "Penguatan Fokus",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamLessonBuffReduce",
+      "name": "Pengurangan Fokus",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamLessonBuff_Exam",
+      "name": "Fokus",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamLessonBuff_Produce",
+      "name": "Fokus",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamLessonChangeSpecifyLessThan",
+      "name": "Perubahan Kenaikan Param",
+      "swapName": "Perubahan Kenaikan Param"
+    },
+    {
+      "id": "Label_ExamLessonChangeSpecifyMoreThan",
+      "name": "Lengah",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamLessonFix",
+      "name": "Param Tetap",
+      "swapName": "Param Tetap"
+    },
+    {
+      "id": "Label_ExamLessonValueMultiple",
+      "name": "Peningkatan Bonus Param",
+      "swapName": "Peningkatan Bonus Param"
+    },
+    {
+      "id": "Label_ExamLessonValueMultipleDown",
+      "name": "Pengurangan Kenaikan Param",
+      "swapName": "Pengurangan Kenaikan Param"
+    },
+    {
+      "id": "Label_ExamPanic",
+      "name": "Panik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamParameterBuff",
+      "name": "Kondisi Prima",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamParameterBuffMultiplePerTurn",
+      "name": "Kondisi Puncak",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamParameterBuffReduce",
+      "name": "Pengurangan Kondisi Prima",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamPlayableValueAdd_Exam",
+      "name": "Batas Penggunaan Skill Card",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamPlayableValueAdd_Produce",
+      "name": "Batas Penggunaan Skill Card",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamPlayableValueHold",
+      "name": "Sisa Penggunaan Dibawa",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamPreservation_Exam",
+      "name": "Konservasi",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamPreservation_Produce",
+      "name": "Konservasi",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamReviewReduce",
+      "name": "Pengurangan Kesan Baik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamReview_Exam",
+      "name": "Kesan Baik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamReview_Produce",
+      "name": "Kesan Baik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamSearchPlayCardStaminaConsumptionChange",
+      "name": "Perubahan Konsumsi Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamSearchPlayCardValueBuff",
+      "name": "Efek Kartu Naik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaConsumptionAdd",
+      "name": "Peningkatan Biaya Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaConsumptionAddDown",
+      "name": "Efek Penalti Stamina Turun",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaConsumptionAddFix",
+      "name": "Tambahan Biaya Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaConsumptionDown",
+      "name": "Pengurangan Biaya Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaConsumptionDownAdd",
+      "name": "Efek Hemat Stamina Naik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaConsumptionDownFix",
+      "name": "Pengurangan Biaya Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaDamage",
+      "name": "Pengurangan Stamina",
+      "swapName": "Pengurangan Stamina"
+    },
+    {
+      "id": "Label_ExamStaminaRecoverAdd",
+      "name": "Efek Pemulihan Stamina Naik",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaRecoverFix",
+      "name": "Pemulihan Stamina",
+      "swapName": "Pemulihan Stamina"
+    },
+    {
+      "id": "Label_ExamStaminaRecoverRestriction",
+      "name": "Pemulihan Stamina Dinonaktifkan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaReduceChange",
+      "name": "Keringanan Biaya Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaReduceFix",
+      "name": "Konsumsi Stamina",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStaminaThresholdAddRestriction",
+      "name": "Biaya Stamina 2x Dinonaktifkan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStanceReset",
+      "name": "Pembatalan Stance",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamStatusEnchant",
+      "name": "Efek Berkelanjutan",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamUplifting_Exam",
+      "name": "Euforia",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ExamUplifting_Produce",
+      "name": "Euforia",
+      "swapName": ""
+    },
+    {
+      "id": "Label_FullPowerPointAdd",
+      "name": "Poin Full Power +",
+      "swapName": "Poin Full Power +"
+    },
+    {
+      "id": "Label_FullPowerPointReduce",
+      "name": "Pengurangan Poin Full Power",
+      "swapName": "Pengurangan Poin Full Power"
+    },
+    {
+      "id": "Label_InitialAdd",
+      "name": "Efek Awal di Hand",
+      "swapName": "Efek Awal di Hand"
+    },
+    {
+      "id": "Label_LessonAdd",
+      "name": "Nilai Param naik",
+      "swapName": "Nilai Param naik"
+    },
+    {
+      "id": "Label_LessonBuffAdd",
+      "name": "Nilai Fokus naik",
+      "swapName": "Nilai Fokus naik"
+    },
+    {
+      "id": "Label_LessonBuffReduce",
+      "name": "Nilai Fokus turun",
+      "swapName": "Nilai Fokus turun"
+    },
+    {
+      "id": "Label_LessonCountAdd",
+      "name": "Jumlah perolehan Param naik",
+      "swapName": "Jumlah perolehan Param naik"
+    },
+    {
+      "id": "Label_LessonCountReduce",
+      "name": "Jumlah perolehan Param turun",
+      "swapName": "Jumlah perolehan Param turun"
+    },
+    {
+      "id": "Label_LessonReduce",
+      "name": "Nilai Param turun",
+      "swapName": "Nilai Param turun"
+    },
+    {
+      "id": "Label_LessonSupport",
+      "name": "Perkuat Sementara",
+      "swapName": ""
+    },
+    {
+      "id": "Label_MentalSkillCard",
+      "name": "Skill Card Mental",
+      "swapName": ""
+    },
+    {
+      "id": "Label_MoveEffectTrigger",
+      "name": "[Efek Berpindah]",
+      "swapName": ""
+    },
+    {
+      "id": "Label_NoDeckDuplication",
+      "name": "Maks. 1 Kartu",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ParameterBuffMultiplePerTurnAdd",
+      "name": "Nilai Kondisi Puncak naik",
+      "swapName": "Nilai Kondisi Puncak naik"
+    },
+    {
+      "id": "Label_ParameterBuffMultiplePerTurnReduce",
+      "name": "Nilai Kondisi Puncak turun",
+      "swapName": "Nilai Kondisi Puncak turun"
+    },
+    {
+      "id": "Label_ParameterBuffTurnAdd",
+      "name": "Nilai Kondisi Prima naik",
+      "swapName": "Nilai Kondisi Prima naik"
+    },
+    {
+      "id": "Label_ParameterBuffTurnReduce",
+      "name": "Nilai Kondisi Prima turun",
+      "swapName": "Nilai Kondisi Prima turun"
+    },
+    {
+      "id": "Label_PlayEffectTriggerChange",
+      "name": "Ganti Syarat Pemicu Efek",
+      "swapName": "Ganti Syarat Pemicu Efek"
+    },
+    {
+      "id": "Label_PlayMovePositionTypeChange",
+      "name": "Ubah Tujuan Setelah Dipakai",
+      "swapName": "Ubah Tujuan Setelah Dipakai"
+    },
+    {
+      "id": "Label_PlayTriggerChange",
+      "name": "Ganti Syarat Penggunaan",
+      "swapName": "Ganti Syarat Penggunaan"
+    },
+    {
+      "id": "Label_ProduceCardChange",
+      "name": "Ganti",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceCardDelete",
+      "name": "Hapus",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceCardDuplicate",
+      "name": "Salin",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceCardIsPlayMovePositionTypeLost",
+      "name": "1x saat Lesson",
+      "swapName": "1x saat Ujian · Stage"
+    },
+    {
+      "id": "Label_ProduceCardPositionType_Hold",
+      "name": "Slot Hold",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceCardStatusEnchant",
+      "name": "[Pertumbuhan]",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceCardUpgrade",
+      "name": "Perkuat",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProducePlanType0",
+      "name": "Umum",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProducePlanType1",
+      "name": "Sense",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProducePlanType2",
+      "name": "Logic",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProducePlanType3",
+      "name": "Anomaly",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceSkillPlanType1",
+      "name": "【Khusus Sense】",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceSkillPlanType2",
+      "name": "【Khusus Logic】",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ProduceSkillPlanType3",
+      "name": "【Khusus Anomaly】",
+      "swapName": ""
+    },
+    {
+      "id": "Label_ReviewAdd",
+      "name": "Nilai Kesan Baik naik",
+      "swapName": "Nilai Kesan Baik naik"
+    },
+    {
+      "id": "Label_ReviewReduce",
+      "name": "Nilai Kesan Baik turun",
+      "swapName": "Nilai Kesan Baik turun"
+    },
+    {
+      "id": "Label_ShopProduceCardPriceDiscountMultiple",
+      "name": "Diskon Skill Card di Konsultasi",
+      "swapName": ""
+    },
+    {
+      "id": "Label_StaminaConsumptionAddTurnAdd",
+      "name": "Penalti Biaya Stamina 2x turun",
+      "swapName": "Penalti Biaya Stamina 2x turun"
+    },
+    {
+      "id": "Label_StaminaConsumptionAddTurnReduce",
+      "name": "Penalti Biaya Stamina 2x naik",
+      "swapName": "Penalti Biaya Stamina 2x naik"
+    },
+    {
+      "id": "Label_StaminaConsumptionDownTurnAdd",
+      "name": "Diskon Biaya Stamina 50% naik",
+      "swapName": "Diskon Biaya Stamina 50% naik"
+    },
+    {
+      "id": "Label_StaminaConsumptionDownTurnReduce",
+      "name": "Diskon Biaya Stamina 50% turun",
+      "swapName": "Diskon Biaya Stamina 50% turun"
+    },
+    {
+      "id": "Label_Stance",
+      "name": "Stance",
+      "swapName": ""
+    },
+    {
+      "id": "Label_StanceLock",
+      "name": "Stance Tetap",
+      "swapName": ""
+    },
+    {
+      "id": "Label_TroubleSkillCard",
+      "name": "Kartu Trouble",
+      "swapName": ""
+    }
+  ]
+}
