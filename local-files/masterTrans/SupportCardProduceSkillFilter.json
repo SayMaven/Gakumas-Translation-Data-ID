@@ -265,6 +265,11 @@
       "id": "s_card_p_skill_filter-vocaladdition-p_trigger-get_produce_card-produce_card_search_count-p_card_search-deck_all-effect_group-visible-exam_lesson_buff-000-0008_0000",
       "order": 45,
       "title": "Peningkatan Parameter saat Memperoleh Skill Card jika Memiliki 8 Skill Card atau Lebih dengan Efek Fokus "
+    },
+    {
+      "id": "s_card_p_skill_filter-vocaladdition-p_trigger-upgrade_produce_card-produce_card_search_count-p_card_search-trouble-deck_all-0001_0000",
+      "order": 46,
+      "title": "Parameter Meningkat saat Memperkuat Skill Card jika Memiliki 1 Kartu Trouble atau Lebih"
     }
   ]
 }
