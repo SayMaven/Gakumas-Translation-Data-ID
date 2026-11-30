@@ -416,6 +416,14 @@
     {
       "id": "story_dearness_hkne_step-01",
       "title": "STEP1"
+    },
+    {
+      "id": "unit_event_group-001-01",
+      "title": "Side Tsubame Amaya"
+    },
+    {
+      "id": "unit_event_group-001-02",
+      "title": "Side Mao Arimura"
     }
   ]
 }

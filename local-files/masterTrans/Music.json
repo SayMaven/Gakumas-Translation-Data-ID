@@ -3820,6 +3820,22 @@
       "lyrics": "Anna Takeuchi",
       "composer": "Anna Takeuchi",
       "arranger": "Takeshi Namura"
+    },
+    {
+      "id": "music-unit-amaoatbm-006",
+      "title": "Unbalance",
+      "displayTitle": "Unbalance",
+      "lyrics": "MONJOE",
+      "composer": "MONJOE",
+      "arranger": "MONJOE,HOHMIE"
+    },
+    {
+      "id": "music-unit-amaoatbm-006-inst",
+      "title": "Unbalance [Instrumental]",
+      "displayTitle": "Unbalance [Instrumental]",
+      "lyrics": "MONJOE",
+      "composer": "MONJOE",
+      "arranger": "MONJOE,HOHMIE"
     }
   ]
 }
