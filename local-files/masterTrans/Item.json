@@ -2356,6 +2356,36 @@
       "name": "Tiket Gacha 10 Tarikan Peluang SSR Produce Idol 10×!",
       "description": "Tiket untuk Gacha 10 Tarikan dengan peluang kemunculan SSR Produce Idol 10×",
       "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-new-wednesday-26-1202-1",
+      "name": "Tiket Gacha Rabu Gakumas",
+      "description": "Tiket yang dapat digunakan di Gacha Rabu Gakumas",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-medal-unit-event-001",
+      "name": "Poster Mahakarya Divergen Menggema",
+      "description": "Item yang dapat ditukar dengan berbagai hadiah di Toko Penukaran Event",
+      "acquisitionRouteDescription": "Produce dan lainnya"
+    },
+    {
+      "id": "item-piece-idol_amao-3-023",
+      "name": "Fragmen [Unbalance] Mao Arimura",
+      "description": "Item untuk Rank Bakat dan Buka Batas Produce Idol",
+      "acquisitionRouteDescription": "Gacha dan lainnya"
+    },
+    {
+      "id": "item-piece-idol_atbm-3-020",
+      "name": "Fragmen [Unbalance] Tsubame Amaya",
+      "description": "Item untuk Rank Bakat dan Buka Batas Produce Idol",
+      "acquisitionRouteDescription": "Gacha dan lainnya"
+    },
+    {
+      "id": "item-ticket-unit-event-001",
+      "name": "Pembatas Buku Pembuka Commu",
+      "description": "Item untuk membuka Commu Event cerita multi-rute",
+      "acquisitionRouteDescription": "Event Cerita Multi-Rute"
     }
   ]
 }

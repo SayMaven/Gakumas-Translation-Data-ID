@@ -56,6 +56,14 @@
     {
       "eventType": 13,
       "name": "Kostum Kenangan"
+    },
+    {
+      "eventType": "EventType_Trail",
+      "name": "Kostum Kenangan"
+    },
+    {
+      "eventType": "EventType_StoryEventUnitStory",
+      "name": "Cerita Multi-Rute"
     }
   ]
 }

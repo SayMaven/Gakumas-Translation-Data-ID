@@ -15104,6 +15104,78 @@
     {
       "id": "achieve-p_idol-ttmr-039",
       "name": "Ikuti Kontes sebanyak {threshold} kali bersama Temari Tsukimura"
+    },
+    {
+      "id": "mission-unit-event-001-mission_1",
+      "name": "Login selama {threshold} hari"
+    },
+    {
+      "id": "mission-unit-event-001-mission_2",
+      "name": "Lulus Ujian Akhir sebanyak {threshold} kali"
+    },
+    {
+      "id": "mission-unit-event-001-mission_3",
+      "name": "Raih total {threshold} evaluasi Produce"
+    },
+    {
+      "id": "mission-unit-event-001-mission_4",
+      "name": "Tukar item di Konsultasi Produce sebanyak {threshold} kali"
+    },
+    {
+      "id": "mission-unit-event-001-mission_5",
+      "name": "Gunakan P-Drink sebanyak {threshold} kali"
+    },
+    {
+      "id": "mission-unit-event-001-mission_6",
+      "name": "Selesaikan SP Lesson sebanyak {threshold} kali"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-01",
+      "name": "Lulus Ujian Akhir saat Produce 【Unbalance】 Mao Arimura"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-02",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-03",
+      "name": "Raih peringkat A+ atau lebih sebanyak {threshold}x saat Produce 【Unbalance】 Mao Arimura"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-04",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-05",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-06",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-01",
+      "name": "Lulus Ujian Akhir saat Produce 【Unbalance】 Tsubame Amaya"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-02",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-03",
+      "name": "Raih peringkat A+ atau lebih sebanyak {threshold}x saat Produce 【Unbalance】 Tsubame Amaya"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-04",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-05",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-06",
+      "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
     }
   ]
 }

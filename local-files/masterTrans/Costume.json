@@ -2959,6 +2959,26 @@
       "id": "hkne-trng-0002",
       "name": "Baju Senam Akademi Hatsuboshi",
       "description": "Beli Baju Senam Akademi Hatsuboshi (Kanae Hiwatari)"
+    },
+    {
+      "id": "amao-cstm-0184",
+      "name": "Unbalance",
+      "description": "Diperoleh dari 【Unbalance】 Mao Arimura"
+    },
+    {
+      "id": "amao-cstm-0185",
+      "name": "Unbalance",
+      "description": "Diperoleh dari Rank Bakat Tahap 4 【Unbalance】 Mao Arimura"
+    },
+    {
+      "id": "atbm-cstm-0184",
+      "name": "Unbalance",
+      "description": "Diperoleh dari 【Unbalance】 Tsubame Amaya"
+    },
+    {
+      "id": "atbm-cstm-0185",
+      "name": "Unbalance",
+      "description": "Diperoleh dari Rank Bakat Tahap 4 【Unbalance】 Tsubame Amaya"
     }
   ]
 }

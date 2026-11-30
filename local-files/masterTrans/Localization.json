@@ -416,6 +416,18 @@
     {
       "id": "producer_ranking.character_detail_sheet.tower_no_layers",
       "description": "Direncanakan untuk pembaruan mendatang"
+    },
+    {
+      "id": "story_event.story_reward",
+      "description": "Cerita Commu Event"
+    },
+    {
+      "id": "story_event.unit_story.unlock_item.complete_prefix_label",
+      "description": "Semua Pembatas Cerita Pembuka Commu telah diperoleh"
+    },
+    {
+      "id": "story_event.unit_story.unlock_item.prefix_label",
+      "description": "Sisa untuk memperoleh Pembatas Cerita Pembuka Commu:"
     }
   ]
 }

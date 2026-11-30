@@ -1987,6 +1987,48 @@
       "order": 20,
       "name": "Metamorphose",
       "detailUrl": "https://stat.game-gakuen-idolmaster.jp/html/help/a8adca61704d4303fcfabce9d73763404b22a28afd92be4060dbb88db4852673/index.html?_cb=c3e6734e2d81779b113c8abea6bbef30b6f45fbaae2362ffcc1bce290abac7a8"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-coin",
+      "order": 6,
+      "name": "Item Toko Penukaran Event"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-finish",
+      "order": 7,
+      "name": "Setelah Event Berakhir"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-mission",
+      "order": 5,
+      "name": "Misi Event"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-point",
+      "order": 3,
+      "name": "Hadiah Akumulasi Pt Event"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-story",
+      "order": 1,
+      "name": "Event Cerita Multi-Rute"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-story-bonus",
+      "order": 2,
+      "name": "Bonus Event"
+    },
+    {
+      "helpCategoryId": "help-unit-story-event",
+      "id": "unit-story-event-event-story-story-unlock",
+      "order": 4,
+      "name": "Commu Event"
     }
   ]
 }
