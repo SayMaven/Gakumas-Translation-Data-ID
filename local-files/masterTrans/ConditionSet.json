@@ -28830,6 +28830,36 @@
       "id": "pannel-mission-event-012_time",
       "number": 2,
       "description": ""
+    },
+    {
+      "id": "cd-release-music-inst-all-001",
+      "number": 14,
+      "description": ""
+    },
+    {
+      "id": "cd-storyread-opening-normal-01",
+      "number": 14,
+      "description": ""
+    },
+    {
+      "id": "cd-unlock-produce-next-idol-audition-master-ranking",
+      "number": 15,
+      "description": ""
+    },
+    {
+      "id": "cd-unlock-produce-next-idol-audition-master-ranking",
+      "number": 16,
+      "description": ""
+    },
+    {
+      "id": "cd-view_home-banner-shop_jewel_item-0045",
+      "number": 2,
+      "description": ""
+    },
+    {
+      "id": "cd-view_p_birthday-2024",
+      "number": 14,
+      "description": ""
     }
   ]
 }

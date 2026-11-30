@@ -1,0 +1,25 @@
+{
+  "rules": {
+    "primaryKeys": [
+      "type"
+    ]
+  },
+  "data": [
+    {
+      "type": "ProducePlanType_Common",
+      "name": "Umum"
+    },
+    {
+      "type": "ProducePlanType_Plan1",
+      "name": "【Khusus Sense】"
+    },
+    {
+      "type": "ProducePlanType_Plan2",
+      "name": "【Khusus Logic】"
+    },
+    {
+      "type": "ProducePlanType_Plan3",
+      "name": "【Khusus Anomaly】"
+    }
+  ]
+}
