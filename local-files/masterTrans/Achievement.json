@@ -7164,6 +7164,66 @@
       "id": "achieve-p_idol-ttmr-039",
       "name": "Pertarungan yang Membakar Semangatku",
       "description": "Ikuti Kontes sebanyak {threshold} kali bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-01",
+      "name": "Harga Diri yang Tak Cocok",
+      "description": "Lulus Ujian Akhir saat Produce 【Unbalance】 Mao Arimura"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-02",
+      "name": "Unbalance",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-03",
+      "name": "Tempat yang Ingin Kubuat Bersinar Ada di Sini",
+      "description": "Raih peringkat A+ atau lebih sebanyak {threshold}x saat Produce 【Unbalance】 Mao Arimura"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-04",
+      "name": "Unbalance +",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-05",
+      "name": "Unbalance ++",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-06",
+      "name": "Unbalance +++",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Mao Arimura hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-01",
+      "name": "Logika yang Tak Cocok",
+      "description": "Lulus Ujian Akhir saat Produce 【Unbalance】 Tsubame Amaya"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-02",
+      "name": "Unbalance",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-03",
+      "name": "Selama Kita Berdua Bersama",
+      "description": "Raih peringkat A+ atau lebih sebanyak {threshold}x saat Produce 【Unbalance】 Tsubame Amaya"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-04",
+      "name": "Unbalance +",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-05",
+      "name": "Unbalance ++",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-06",
+      "name": "Unbalance +++",
+      "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
     }
   ]
 }

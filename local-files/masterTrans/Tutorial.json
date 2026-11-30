@@ -2747,6 +2747,55 @@
       "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
       "texts": [],
       "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_GradeMission",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_Panorama",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_PanoramaLive",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_Trail",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_StoryEventCharacterIntroduction",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_CharacterIntroductionTips",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_StoryEventUnitStory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
     }
   ]
 }

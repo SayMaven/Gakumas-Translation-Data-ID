@@ -1121,6 +1121,14 @@
       "appealText": "",
       "highAppealText": "",
       "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button-01080-wednesday-001",
+      "order": 1,
+      "name": "Tarik dengan Tiket Gacha Rabu Gakumas",
+      "description": "Tarik dengan Tiket",
+      "appealText": "",
+      "highAppealText": ""
     }
   ]
 }

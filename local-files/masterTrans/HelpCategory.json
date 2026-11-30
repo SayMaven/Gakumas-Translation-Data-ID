@@ -308,6 +308,12 @@
       "name": "　",
       "texts": [],
       "hiddenHelpList": true
+    },
+    {
+      "id": "help-unit-story-event",
+      "order": 24,
+      "name": "Event Cerita Multi-Rute",
+      "texts": []
     }
   ]
 }

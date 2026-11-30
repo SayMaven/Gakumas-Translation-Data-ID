@@ -1184,6 +1184,10 @@
     {
       "id": "panel_mission-event-012-group_2",
       "name": "Panel Mission Group 2"
+    },
+    {
+      "id": "mission-group-unit-event-001",
+      "name": "Divergen Menggema"
     }
   ]
 }

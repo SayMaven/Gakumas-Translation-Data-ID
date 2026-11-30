@@ -1256,6 +1256,22 @@
     {
       "id": "shop_pack_item-0073",
       "name": "Paket Support 2.5th Anniversary"
+    },
+    {
+      "id": "shop_costume_costume_head_hume-hair-0009",
+      "name": "Pita Besar (Ume Hanami)"
+    },
+    {
+      "id": "shop_costume_costume_head_kcna-hair-0009",
+      "name": "Pita Besar (China Kuramoto)"
+    },
+    {
+      "id": "shop_costume_costume_head_shro-hair-0009",
+      "name": "Pita Besar (Hiro Shinosawa)"
+    },
+    {
+      "id": "shop_pass_item-0032",
+      "name": "Mission Pass Premium Desember 2026"
     }
   ]
 }
