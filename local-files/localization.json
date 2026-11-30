@@ -6773,7 +6773,7 @@
   "story.story_event.section.unlockable_condition_lock_text": "Buka menggunakan kunci pembuka",
   "story.story_event.title": "Commu Event",
   "story.story_event.unit_story.confirm_sheet.description": "Pilih cerita yang ingin dilihat menggunakan <color=#u:Positive>{0}</color>",
-  "story.story_event.unit_story.confirm_sheet.not_item_consumption": "Tidak ada item yang digunakan",
+  "story.story_event.unit_story.confirm_sheet.not_item_consumption": "Tidak terpakai",
   "story.story_event.unit_story.confirm_sheet.shortage_unlock_item": "Item tidak mencukupi",
   "story.story_event.unit_story.confirm_sheet.title": "Cerita Unit",
   "story.story_event.unlock_count": "Terbuka",

@@ -2383,7 +2383,7 @@
     },
     {
       "id": "item-ticket-unit-event-001",
-      "name": "Pembatas Buku Pembuka Commu",
+      "name": "Pembatas Buku",
       "description": "Item untuk membuka Commu Event cerita multi-rute",
       "acquisitionRouteDescription": "Event Cerita Multi-Rute"
     }
