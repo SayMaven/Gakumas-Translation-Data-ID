@@ -3177,7 +3177,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3187,7 +3187,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3257,7 +3257,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3277,7 +3277,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3323,7 +3323,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3333,7 +3333,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3403,7 +3403,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3423,7 +3423,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3469,7 +3469,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3479,7 +3479,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3549,7 +3549,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3569,7 +3569,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3615,7 +3615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3625,7 +3625,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3695,7 +3695,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3715,7 +3715,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3761,7 +3761,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3771,7 +3771,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3841,7 +3841,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -3861,7 +3861,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3907,7 +3907,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3917,7 +3917,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3987,7 +3987,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4007,7 +4007,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4053,7 +4053,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4063,7 +4063,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4133,7 +4133,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4153,7 +4153,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4199,7 +4199,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4209,7 +4209,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4279,7 +4279,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4299,7 +4299,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4345,7 +4345,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4355,7 +4355,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4425,7 +4425,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4445,7 +4445,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4491,7 +4491,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4501,7 +4501,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4571,7 +4571,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4591,7 +4591,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4637,7 +4637,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4647,7 +4647,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4717,7 +4717,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4737,7 +4737,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4783,7 +4783,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4793,7 +4793,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -4863,7 +4863,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -4883,7 +4883,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4929,7 +4929,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -4939,7 +4939,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5009,7 +5009,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5029,7 +5029,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5075,7 +5075,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5085,7 +5085,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5155,7 +5155,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5175,7 +5175,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5221,7 +5221,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5231,7 +5231,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5301,7 +5301,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5321,7 +5321,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5367,7 +5367,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5377,7 +5377,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5447,7 +5447,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5467,7 +5467,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5513,7 +5513,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5523,7 +5523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5593,7 +5593,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5613,7 +5613,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5659,7 +5659,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5669,7 +5669,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5739,7 +5739,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5759,7 +5759,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5805,7 +5805,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5815,7 +5815,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -5885,7 +5885,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -5905,7 +5905,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5951,7 +5951,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -5961,7 +5961,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6031,7 +6031,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6051,7 +6051,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6097,7 +6097,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6107,7 +6107,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6177,7 +6177,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6197,7 +6197,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6243,7 +6243,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6253,7 +6253,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6323,7 +6323,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6343,7 +6343,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6389,7 +6389,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6399,7 +6399,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6469,7 +6469,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6489,7 +6489,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6535,7 +6535,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6545,7 +6545,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6615,7 +6615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6635,7 +6635,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6681,7 +6681,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6691,7 +6691,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6761,7 +6761,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6781,7 +6781,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6827,7 +6827,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6837,7 +6837,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6907,7 +6907,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -6927,7 +6927,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6973,7 +6973,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -6983,7 +6983,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7053,7 +7053,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7073,7 +7073,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7119,7 +7119,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7129,7 +7129,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7199,7 +7199,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7219,7 +7219,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7265,7 +7265,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7275,7 +7275,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7345,7 +7345,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7365,7 +7365,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7411,7 +7411,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7421,7 +7421,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7491,7 +7491,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7511,7 +7511,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7557,7 +7557,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7567,7 +7567,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7637,7 +7637,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7657,7 +7657,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7703,7 +7703,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7713,7 +7713,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7783,7 +7783,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7803,7 +7803,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7849,7 +7849,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7859,7 +7859,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -7929,7 +7929,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7949,7 +7949,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -7995,7 +7995,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8005,7 +8005,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8075,7 +8075,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "acak di Deck/Discard "
+          "text": "acak di Deck/Discard dipindah ke "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -8095,7 +8095,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": " "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8141,7 +8141,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8151,7 +8151,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8277,7 +8277,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8287,7 +8287,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8413,7 +8413,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8423,7 +8423,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8549,7 +8549,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8559,7 +8559,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8685,7 +8685,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8695,7 +8695,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8821,7 +8821,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8831,7 +8831,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -8957,7 +8957,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -8967,7 +8967,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9093,7 +9093,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9103,7 +9103,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9229,7 +9229,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9239,7 +9239,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9365,7 +9365,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9375,7 +9375,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9501,7 +9501,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9511,7 +9511,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9637,7 +9637,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9647,7 +9647,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9773,7 +9773,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9783,7 +9783,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -9909,7 +9909,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -9919,7 +9919,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10045,7 +10045,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10055,7 +10055,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10181,7 +10181,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10191,7 +10191,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10317,7 +10317,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10327,7 +10327,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10453,7 +10453,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10463,7 +10463,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10589,7 +10589,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10599,7 +10599,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10725,7 +10725,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10735,7 +10735,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10861,7 +10861,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -10871,7 +10871,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -10997,7 +10997,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11007,7 +11007,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11133,7 +11133,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11143,7 +11143,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11269,7 +11269,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11279,7 +11279,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11405,7 +11405,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11415,7 +11415,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11541,7 +11541,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11551,7 +11551,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11677,7 +11677,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11687,7 +11687,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11833,7 +11833,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11843,7 +11843,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -11989,7 +11989,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -11999,7 +11999,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -12145,7 +12145,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -12155,7 +12155,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -12301,7 +12301,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -12311,7 +12311,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -12457,7 +12457,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -12467,7 +12467,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -12613,7 +12613,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -12623,7 +12623,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -12769,7 +12769,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -12779,7 +12779,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -12925,7 +12925,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -12935,7 +12935,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -13081,7 +13081,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -13091,7 +13091,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -13237,7 +13237,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -13247,7 +13247,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -13393,7 +13393,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -13403,7 +13403,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -13549,7 +13549,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -13559,7 +13559,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -13705,7 +13705,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -13715,7 +13715,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -13861,7 +13861,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -13871,7 +13871,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14017,7 +14017,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14027,7 +14027,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14173,7 +14173,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14183,7 +14183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14329,7 +14329,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14339,7 +14339,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14485,7 +14485,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14495,7 +14495,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14641,7 +14641,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14651,7 +14651,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14797,7 +14797,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14807,7 +14807,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -14953,7 +14953,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -14963,7 +14963,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -15109,7 +15109,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -15119,7 +15119,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -15265,7 +15265,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -15275,7 +15275,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -15421,7 +15421,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -15431,7 +15431,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -15577,7 +15577,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -15587,7 +15587,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -15733,7 +15733,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -15743,7 +15743,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -15889,7 +15889,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -15899,7 +15899,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16045,7 +16045,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16055,7 +16055,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16201,7 +16201,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16211,7 +16211,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16357,7 +16357,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16367,7 +16367,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16513,7 +16513,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16523,7 +16523,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16669,7 +16669,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16679,7 +16679,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16825,7 +16825,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16835,7 +16835,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -16981,7 +16981,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -16991,7 +16991,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -17137,7 +17137,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -17147,7 +17147,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -17293,7 +17293,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -17303,7 +17303,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -17449,7 +17449,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -17459,7 +17459,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -17605,7 +17605,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -17615,7 +17615,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -17761,7 +17761,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -17771,7 +17771,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -17917,7 +17917,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -17927,7 +17927,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -18073,7 +18073,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -18083,7 +18083,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -18229,7 +18229,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -18239,7 +18239,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -18385,7 +18385,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -18395,7 +18395,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -18541,7 +18541,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -18551,7 +18551,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -79611,7 +79611,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79621,7 +79621,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -79767,7 +79767,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79777,7 +79777,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -79923,7 +79923,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -79933,7 +79933,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -80079,7 +80079,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80089,7 +80089,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -80235,7 +80235,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80245,7 +80245,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -80391,7 +80391,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80401,7 +80401,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -80547,7 +80547,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80557,7 +80557,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -80703,7 +80703,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80713,7 +80713,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -80859,7 +80859,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -80869,7 +80869,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -81015,7 +81015,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "Tiap ujian, maks. "
+          "text": "Tiap ujian, "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -81025,7 +81025,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": ""
+          "text": "maks. "
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
