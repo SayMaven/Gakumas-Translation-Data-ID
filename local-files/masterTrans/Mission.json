@@ -15176,6 +15176,90 @@
     {
       "id": "achieve-i_card-atbm-3-020-06",
       "name": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "hidden_mission-tower_hkne-clear_star_40",
+      "name": "Dapatkan sebuah bintang di 【Idol Road】"
+    },
+    {
+      "id": "mission-research-event-011-mission_1",
+      "name": "Login selama {threshold} hari!"
+    },
+    {
+      "id": "mission-research-event-011-mission_10",
+      "name": "Selesaikan Produce sambil memiliki Skill Card \"Pose Tajam Sempurna\""
+    },
+    {
+      "id": "mission-research-event-011-mission_11",
+      "name": "Selesaikan Produce sambil memiliki Skill Card \"Ubah Tampilan\""
+    },
+    {
+      "id": "mission-research-event-011-mission_12",
+      "name": "Selesaikan SP Lesson {threshold} kali"
+    },
+    {
+      "id": "mission-research-event-011-mission_2",
+      "name": "Lulus Ujian Final {threshold} kali dengan Produce Idol dari Sense"
+    },
+    {
+      "id": "mission-research-event-011-mission_3",
+      "name": "Lakukan Konsultasi {threshold} kali saat Produce"
+    },
+    {
+      "id": "mission-research-event-011-mission_8",
+      "name": "Selesaikan Produce sambil memiliki Skill Card \"Untuk Dirimu yang Bersinar\""
+    },
+    {
+      "id": "mission-research-event-011-mission_9",
+      "name": "Selesaikan Produce sambil memiliki Skill Card \"Raihlah!\""
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-01",
+      "name": "【Shirube】Lulus Ujian Final saat mem-produce Rinami Himesaki"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-02",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-03",
+      "name": "【Shirube】Raih Penilaian A+ atau lebih tinggi {threshold} kali saat mem-produce Rinami Himesaki"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-04",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-05",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-06",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-01",
+      "name": "【Shirube】Lulus Ujian Final saat mem-produce Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-02",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-03",
+      "name": "【Shirube】Raih Penilaian A+ atau lebih tinggi {threshold} kali saat mem-produce Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-04",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-05",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-06",
+      "name": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
     }
   ]
 }

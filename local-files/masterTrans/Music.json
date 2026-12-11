@@ -3836,6 +3836,22 @@
       "lyrics": "MONJOE",
       "composer": "MONJOE",
       "arranger": "MONJOE,HOHMIE"
+    },
+    {
+      "id": "music-all-hrnm-015",
+      "title": "Shirube",
+      "displayTitle": "Shirube",
+      "lyrics": "Kunio Juo",
+      "composer": "Takafumi Satou",
+      "arranger": "Shu Kanematsu"
+    },
+    {
+      "id": "music-all-ttmr-015",
+      "title": "Shirube",
+      "displayTitle": "Shirube",
+      "lyrics": "Kunio Juo",
+      "composer": "Takafumi Satou",
+      "arranger": "Shu Kanematsu"
     }
   ]
 }

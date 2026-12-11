@@ -2979,6 +2979,41 @@
       "id": "atbm-cstm-0185",
       "name": "Unbalance",
       "description": "Diperoleh dari Rank Bakat Tahap 4 【Unbalance】 Tsubame Amaya"
+    },
+    {
+      "id": "hkne-cstm-0072",
+      "name": "Gold Brilliance",
+      "description": "Selesaikan Stage 10 Idol Road Kanae Hiwatari"
+    },
+    {
+      "id": "hkne-cstm-0073",
+      "name": "Platinum Shine",
+      "description": "Selesaikan Stage 15 Idol Road Kanae Hiwatari"
+    },
+    {
+      "id": "hkne-cstm-0110",
+      "name": "Jet-black brilliance",
+      "description": "Selesaikan Stage 25 Idol Road Kanae Hiwatari"
+    },
+    {
+      "id": "hrnm-cstm-0141",
+      "name": "Shirube",
+      "description": "【Shirube】Dapatkan Rinami Himesaki"
+    },
+    {
+      "id": "hrnm-cstm-0142",
+      "name": "Shirube",
+      "description": "【Shirube】Dapatkan pada Tahap Rank Bakat ke-4 Rinami Himesaki"
+    },
+    {
+      "id": "ttmr-cstm-0141",
+      "name": "Shirube",
+      "description": "【Shirube】Dapatkan Temari Tsukimura"
+    },
+    {
+      "id": "ttmr-cstm-0142",
+      "name": "Shirube",
+      "description": "【Shirube】Dapatkan pada Tahap Rank Bakat ke-4 Temari Tsukimura"
     }
   ]
 }

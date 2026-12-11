@@ -1188,6 +1188,10 @@
     {
       "id": "mission-group-unit-event-001",
       "name": "Divergen Menggema"
+    },
+    {
+      "id": "mission-group-research-event-011",
+      "name": "Seminar Asari 011"
     }
   ]
 }

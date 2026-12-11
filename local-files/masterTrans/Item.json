@@ -2386,6 +2386,54 @@
       "name": "Pembatas Buku",
       "description": "Item untuk membuka Commu Event cerita multi-rute",
       "acquisitionRouteDescription": "Event Cerita Multi-Rute"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-a",
+      "name": "Jawaban Q1 A \"5 Juta Kali\"",
+      "description": "Item jawaban Q1 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Hingga siaran langsung 2026/12/21, manakah angka terdekat untuk total tantangan Produce Idol H.I.F. (termasuk Ujian Seleksi dan Babak Utama)?",
+      "acquisitionRouteDescription": "Toko Penukaran"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-b",
+      "name": "Jawaban Q1 B \"30 Juta Kali\"",
+      "description": "Item jawaban Q1 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Hingga siaran langsung 2026/12/21, manakah angka terdekat untuk total tantangan Produce Idol H.I.F. (termasuk Ujian Seleksi dan Babak Utama)?",
+      "acquisitionRouteDescription": "Toko Penukaran"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-c",
+      "name": "Jawaban Q1 C \"50 Juta Kali\"",
+      "description": "Item jawaban Q1 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Hingga siaran langsung 2026/12/21, manakah angka terdekat untuk total tantangan Produce Idol H.I.F. (termasuk Ujian Seleksi dan Babak Utama)?",
+      "acquisitionRouteDescription": "Toko Penukaran"
+    },
+    {
+      "id": "item-medal-research-event-011",
+      "name": "Tanuki Seminar",
+      "description": "Item yang dapat ditukarkan dengan berbagai hadiah di toko event",
+      "acquisitionRouteDescription": "Produce, dll."
+    },
+    {
+      "id": "item-piece-idol_hrnm-3-019",
+      "name": "[Shirube] Piece Rinami Himesaki",
+      "description": "Item yang digunakan untuk membuka batas dan potensi Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
+    },
+    {
+      "id": "item-piece-idol_ttmr-3-019",
+      "name": "[Shirube] Piece Temari Tsukimura",
+      "description": "Item yang digunakan untuk membuka batas dan potensi Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
+    },
+    {
+      "id": "item-quiz-01-event-001-exchange",
+      "name": "Tiket Q1 \"Kuis Akhir Tahun Hatsuboshi☆\"",
+      "description": "Item untuk menukar item jawaban di Toko Penukaran Q1 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-research-event-011",
+      "name": "Stiker Asari-sensei",
+      "description": "Item yang digunakan untuk mengacak ulang kemampuan memory di event Seminar Produce Asari-sensei",
+      "acquisitionRouteDescription": "Produce, dll."
     }
   ]
 }

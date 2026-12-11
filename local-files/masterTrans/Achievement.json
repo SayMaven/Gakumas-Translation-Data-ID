@@ -7224,6 +7224,66 @@
       "id": "achieve-i_card-atbm-3-020-06",
       "name": "Unbalance +++",
       "description": "Tingkatkan tahap Latihan Khusus 【Unbalance】 Tsubame Amaya hingga Lv. {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-01",
+      "name": "Sosok yang Kuinginkan",
+      "description": "【Shirube】Lulus Ujian Final saat mem-produce Rinami Himesaki"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-02",
+      "name": "Shirube",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-03",
+      "name": "Sang \"Bintang Kejora\" Paling Bahagia di Dunia",
+      "description": "【Shirube】Raih Penilaian A+ atau lebih tinggi {threshold} kali saat mem-produce Rinami Himesaki"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-04",
+      "name": "Shirube +",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-05",
+      "name": "Shirube ++",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hrnm-3-019-06",
+      "name": "Shirube +++",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Rinami Himesaki ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-01",
+      "name": "Cahaya Superstar",
+      "description": "【Shirube】Lulus Ujian Final saat mem-produce Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-02",
+      "name": "Shirube",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-03",
+      "name": "Maukah Kau Memanggilku Seperti Itu?",
+      "description": "【Shirube】Raih Penilaian A+ atau lebih tinggi {threshold} kali saat mem-produce Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-04",
+      "name": "Shirube +",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-05",
+      "name": "Shirube ++",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-ttmr-3-019-06",
+      "name": "Shirube +++",
+      "description": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
     }
   ]
 }
