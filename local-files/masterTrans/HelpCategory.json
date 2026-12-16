@@ -291,9 +291,9 @@
     {
       "id": "help-refine",
       "order": 101,
-      "name": "　",
+      "name": "TOPS ~ Ujian Rank Producer Hatsuboshi ~",
       "texts": [],
-      "hiddenHelpList": true
+      "hiddenHelpList": false
     },
     {
       "id": "help-selectloginbonus",

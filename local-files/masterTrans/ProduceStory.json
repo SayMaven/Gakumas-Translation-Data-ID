@@ -18559,7 +18559,7 @@
     },
     {
       "id": "p_story-001-hkne-after-step-1-normal-01",
-      "title": "A curious mood",
+      "title": "Suasana hati yang penasaran",
       "produceEventHintProduceConditionDescriptions": [
         " Capai Bond Lv 7 atau lebih tinggi ",
         " Before the test, ensure all parameters are at 80% or more of evaluation criteria"
@@ -18567,7 +18567,7 @@
     },
     {
       "id": "p_story-001-hkne-after-step-1-normal-02",
-      "title": "A curious mood",
+      "title": "Suasana hati yang penasaran",
       "produceEventHintProduceConditionDescriptions": [
         " Capai Bond Lv 4 atau lebih tinggi ",
         " Before the test, ensure all parameters are at 50% or more of evaluation criteria"
@@ -18575,12 +18575,12 @@
     },
     {
       "id": "p_story-001-hkne-after-step-1-normal-03",
-      "title": "A curious mood",
+      "title": "Suasana hati yang penasaran",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-001-hkne-after-step-2-normal-01",
-      "title": "A curious mood",
+      "title": "Suasana hati yang penasaran",
       "produceEventHintProduceConditionDescriptions": [
         " Capai Bond Lv 7 atau lebih tinggi ",
         " Before the test, ensure all parameters are at 80% or more of evaluation criteria"
@@ -18588,7 +18588,7 @@
     },
     {
       "id": "p_story-001-hkne-after-step-2-normal-02",
-      "title": "A curious mood",
+      "title": "Suasana hati yang penasaran",
       "produceEventHintProduceConditionDescriptions": [
         " Capai Bond Lv 4 atau lebih tinggi ",
         " Before the test, ensure all parameters are at 50% or more of evaluation criteria"
@@ -18596,7 +18596,7 @@
     },
     {
       "id": "p_story-001-hkne-after-step-2-normal-03",
-      "title": "A curious mood",
+      "title": "Suasana hati yang penasaran",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18619,7 +18619,7 @@
     },
     {
       "id": "p_story-001-hkne-ending-normal-02",
-      "title": "【B End】As an Idol",
+      "title": "【B End】Sebagai Seorang Idol",
       "produceEventHintProduceConditionDescriptions": [
         " Capai Bond Lv 4 atau lebih tinggi ",
         " Peringkat 2 pada ujian final"
@@ -18634,14 +18634,14 @@
     },
     {
       "id": "p_story-001-hkne-ending-normal-04",
-      "title": "【D End】The Road I Set Out On",
+      "title": "【D End】Jalan yang Kumulai",
       "produceEventHintProduceConditionDescriptions": [
         " Peringkat 4 atau 5 pada ujian final"
       ]
     },
     {
       "id": "p_story-001-hkne-ending-normal-05",
-      "title": "【E End】A Choice as Her Attendant",
+      "title": "【E End】Pilihan Sebagai Pelayan Pribadi",
       "produceEventHintProduceConditionDescriptions": [
         " Peringkat 6 pada ujian final"
       ]
@@ -18673,7 +18673,7 @@
     },
     {
       "id": "p_story-001-hkne-opening-normal-01",
-      "title": "Production starts!",
+      "title": "Produce dimulai!",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18725,12 +18725,12 @@
     },
     {
       "id": "p_story-event-001_hkne_activity_002",
-      "title": "Which Idol Caught Your Eye?",
+      "title": "Idol Mana yang Menarik Perhatianmu?",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_activity_003",
-      "title": "The Maid Cafe Everyone’s Talking About",
+      "title": "Maid Cafe yang Sedang Ramai Dibicarakan",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18745,12 +18745,12 @@
     },
     {
       "id": "p_story-event-001_hkne_activity_006",
-      "title": "An Interrogation over Tea",
+      "title": "Interogasi Saat Minum Teh",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_activity_007",
-      "title": "Her Ladyship’s Choice",
+      "title": "Pilihan Nona Muda",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18765,7 +18765,7 @@
     },
     {
       "id": "p_story-event-001_hkne_activity_010",
-      "title": "The Worry-Song Karaoke Room",
+      "title": "Ruang Karaoke Tempat Curhat",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18790,7 +18790,7 @@
     },
     {
       "id": "p_story-event-001_hkne_activity_015",
-      "title": "A Mandatory Day Off",
+      "title": "Hari Libur Wajib",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18800,22 +18800,22 @@
     },
     {
       "id": "p_story-event-001_hkne_activity_017-01",
-      "title": "The Legendary Melon Bread",
+      "title": "Roti Melon Legendaris",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_activity_017-02",
-      "title": "The Legendary Melon Bread",
+      "title": "Roti Melon Legendaris",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_activity_018-01",
-      "title": "Himawatari’s Move",
+      "title": "Jurus Andalan Hiwatari",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_activity_018-02",
-      "title": "Himawatari’s Move",
+      "title": "Jurus Andalan Hiwatari",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18825,12 +18825,12 @@
     },
     {
       "id": "p_story-event-001_hkne_activity_020",
-      "title": "Mind Your Grooming!",
+      "title": "Perhatikan Penampilanmu!",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_001",
-      "title": "Insider Knowledge",
+      "title": "Pengetahuan Khas Lapangan",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18840,17 +18840,17 @@
     },
     {
       "id": "p_story-event-001_hkne_school_003",
-      "title": "Support Is Important!",
+      "title": "Dukungan Itu Penting!",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_004",
-      "title": "Kanae’s Strength",
+      "title": "Keunggulan Kanae",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_005",
-      "title": "When Did You Start Wearing Your Favorite Idol’s Happi Coat?",
+      "title": "Sejak Kapan Memakai Happi Oshi?",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18860,27 +18860,27 @@
     },
     {
       "id": "p_story-event-001_hkne_school_007",
-      "title": "What’s an SP?",
+      "title": "Apa Itu SP?",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_008",
-      "title": "One More Time!",
+      "title": "Sekali Lagi!",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_009",
-      "title": "Bath Time Is Important!",
+      "title": "Waktu Mandi Itu Penting!",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_010",
-      "title": "Producing Together",
+      "title": "Produce Berdua",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-event-001_hkne_school_011",
-      "title": "Kanae’s Lesson",
+      "title": "Lesson Kanae",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18905,7 +18905,7 @@
     },
     {
       "id": "p_story-s_card-1-0013-02",
-      "title": "Let’s Do Our Best Today, Too♪",
+      "title": "Ayo Berjuang Bersama Hari Ini Juga♪",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -18925,12 +18925,12 @@
     },
     {
       "id": "p_story-s_card-3-0115-02",
-      "title": "Matching Hamburgers",
+      "title": "Burger Kembar",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
       "id": "p_story-s_card-3-0115-03",
-      "title": "Is This a Fancy Restaurant?",
+      "title": "Apa Ini Restoran Mewah?",
       "produceEventHintProduceConditionDescriptions": []
     },
     {

@@ -2060,7 +2060,7 @@
     {
       "id": "item-produce_continue-1",
       "name": "Tiket Coba Lagi",
-      "description": "Tiket yang digunakan untuk mengulang (retry) dalam Produce",
+      "description": "Tiket yang digunakan untuk mengulang (retry) dalam Produce atau TOPS",
       "acquisitionRouteDescription": "Toko Penukaran AP, dll."
     },
     {
