@@ -399,11 +399,11 @@
     },
     {
       "id": "card.sort.research_event_consumption_item_bonus",
-      "description": "Bonus Event Seminar Produce Asari-sensei "
+      "description": "Bonus Event"
     },
     {
       "id": "card.sort.story_event_point_bonus",
-      "description": "Bonus Event Hiwatari Kanae Ep.0 "
+      "description": "Bonus Event"
     },
     {
       "id": "login_bonus.selectable.cancel_sheet.description",
@@ -428,6 +428,18 @@
     {
       "id": "story_event.unit_story.unlock_item.prefix_label",
       "description": "Sisa untuk memperoleh Pembatas Cerita Pembuka Commu:"
+    },
+    {
+      "id": "refine.retire.description",
+      "description": "Mundur dari TOPS dan kembali ke Home?\\n<color=#u:Negative>※ Data TOPS saat ini akan dihapus\\n※ Misi \"Raih Rank 〇\" tidak akan terhitung selesai</color>"
+    },
+    {
+      "id": "refine.retire.description_home",
+      "description": "Mundur dari TOPS?\\n<color=#u:Negative>※ Data TOPS saat ini akan dihapus\\n※ Misi \"Raih Rank 〇\" tidak akan terhitung selesai</color>"
+    },
+    {
+      "id": "refine.schedule.step.setup.description",
+      "description": "Gunakan P-Point untuk memperkuat, menghapus, mengubah, atau mengkustomisasi Skill Card, menukar P-Drink, serta memulihkan atau menambah Stamina maks."
     }
   ]
 }

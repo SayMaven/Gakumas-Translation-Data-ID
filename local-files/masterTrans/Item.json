@@ -2434,6 +2434,114 @@
       "name": "Stiker Asari-sensei",
       "description": "Item yang digunakan untuk mengacak ulang kemampuan memory di event Seminar Produce Asari-sensei",
       "acquisitionRouteDescription": "Produce, dll."
+    },
+    {
+      "id": "item-coin-highscorerush-event-017",
+      "name": "Cahaya Bintang",
+      "description": "Item yang digunakan di gacha event Bulan Peningkatan Idol Kunio Juo 〜Kilau Para Bintang〜 (Misuzu Hataya/Lilja Katsuragi)",
+      "acquisitionRouteDescription": "Produce mode event, dll."
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-a",
+      "name": "Jawaban Q2 A \"Tsubame\"",
+      "description": "Item jawaban Q2 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Siapa Idol yang tampil pada Support Card yang bisa didapatkan dari Story Event \"Berkas Kasus Akhir Tahun Akademi Hatsuboshi\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-b",
+      "name": "Jawaban Q2 B \"Temari\"",
+      "description": "Item jawaban Q2 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Siapa Idol yang tampil pada Support Card yang bisa didapatkan dari Story Event \"Berkas Kasus Akhir Tahun Akademi Hatsuboshi\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-c",
+      "name": "Jawaban Q2 C \"Kotone\"",
+      "description": "Item jawaban Q2 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Siapa Idol yang tampil pada Support Card yang bisa didapatkan dari Story Event \"Berkas Kasus Akhir Tahun Akademi Hatsuboshi\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-d",
+      "name": "Jawaban Q2 D \"Sena\"",
+      "description": "Item jawaban Q2 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Siapa Idol yang tampil pada Support Card yang bisa didapatkan dari Story Event \"Berkas Kasus Akhir Tahun Akademi Hatsuboshi\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-a",
+      "name": "Jawaban Q3 A \"Inoshi-ssho!\"",
+      "description": "Item jawaban Q3 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Lirik manakah berikut ini yang muncul pada Gravure Gacha Live berikutnya?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-b",
+      "name": "Jawaban Q3 B \"Saat lonceng berbunyi, ayo semangat!\"",
+      "description": "Item jawaban Q3 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Lirik manakah berikut ini yang muncul pada Gravure Gacha Live berikutnya?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-c",
+      "name": "Jawaban Q3 C \"Pokoknya! Ini keberuntungan!\"",
+      "description": "Item jawaban Q3 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Lirik manakah berikut ini yang muncul pada Gravure Gacha Live berikutnya?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-a",
+      "name": "Jawaban Q4 A \"12 Kali\"",
+      "description": "Item jawaban Q4 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Berapa kali kata \"Doya\" dinyanyikan dalam Live in-game \"Garakuta Road\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-b",
+      "name": "Jawaban Q4 B \"16 Kali\"",
+      "description": "Item jawaban Q4 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Berapa kali kata \"Doya\" dinyanyikan dalam Live in-game \"Garakuta Road\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-c",
+      "name": "Jawaban Q4 C \"24 Kali\"",
+      "description": "Item jawaban Q4 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Berapa kali kata \"Doya\" dinyanyikan dalam Live in-game \"Garakuta Road\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-d",
+      "name": "Jawaban Q4 D \"32 Kali\"",
+      "description": "Item jawaban Q4 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"\nPertanyaan: Berapa kali kata \"Doya\" dinyanyikan dalam Live in-game \"Garakuta Road\"?",
+      "acquisitionRouteDescription": "Konfirmasi"
+    },
+    {
+      "id": "item-gashaticket-new-wednesday-26-1216-1",
+      "name": "Tiket Gacha Rabu Gakumas",
+      "description": "Tiket yang digunakan di Gacha Rabu Gakumas",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-piece-idol_hmsz-3-022",
+      "name": "[Kaisou Lullaby] Piece Misuzu Hataya",
+      "description": "Item yang digunakan untuk membuka potensi dan Talent Bloom Produce Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
+    },
+    {
+      "id": "item-quiz-02-event-001-exchange",
+      "name": "Tiket Jawaban Q2 \"Kuis Akhir Tahun Hatsuboshi☆\"",
+      "description": "Item untuk menukar item jawaban di Toko Penukaran Q2 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-03-event-001-exchange",
+      "name": "Tiket Jawaban Q3 \"Kuis Akhir Tahun Hatsuboshi☆\"",
+      "description": "Item untuk menukar item jawaban di Toko Penukaran Q3 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-04-event-001-exchange",
+      "name": "Tiket Jawaban Q4 \"Kuis Akhir Tahun Hatsuboshi☆\"",
+      "description": "Item untuk menukar item jawaban di Toko Penukaran Q4 \"Kuis Akhir Tahun Hatsuboshi☆Dengan Penuh Percaya Diri!\"",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-refine_global-001",
+      "name": "Sertifikat TOPS",
+      "description": "Item yang digunakan di Toko Penukaran TOPS",
+      "acquisitionRouteDescription": "Misi TOPS"
     }
   ]
 }

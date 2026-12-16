@@ -2796,6 +2796,226 @@
       "step": 1,
       "subStep": 1,
       "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_GradeMission",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_Panorama",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_PanoramaLive",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_Trail",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_StoryEventCharacterIntroduction",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_CharacterIntroductionTips",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_StoryEventUnitStory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_Refine",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineTop",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineMainMemory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineSubMemory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefinePark",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineScheduleStepLesson",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineStepAudition",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineStepLesson",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineStepSetup",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineActionPresentGroup",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineActionSubProduceCardSwap",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineMainMemoryEdit",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
+    },
+    {
+      "tutorialType": "TutorialType_RefineSubMemoryEdit",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "navigationType": "TutorialNavigationType_Tips",
+      "navigationPositionType": "TutorialNavigationPositionType_Unknown",
+      "tutorialProduceCommandType": "TutorialProduceCommandType_Unknown",
+      "texts": [],
+      "title": ""
     }
   ]
 }

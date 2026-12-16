@@ -3679,8 +3679,8 @@
     },
     {
       "id": "music-bgm-01_056",
-      "title": "Garakuta Road [H.I.F. Arrange]",
-      "displayTitle": "Garakuta Road [H.I.F. Arrange]",
+      "title": "Garakuta Road [H.I.F. BGM Version]",
+      "displayTitle": "Garakuta Road [H.I.F. BGM Version]",
       "lyrics": "",
       "composer": "",
       "arranger": ""
@@ -3852,6 +3852,22 @@
       "lyrics": "Kunio Juo",
       "composer": "Takafumi Satou",
       "arranger": "Shu Kanematsu"
+    },
+    {
+      "id": "music-char-hmsz-006",
+      "title": "Kaisou Lullaby",
+      "displayTitle": "Kaisou Lullaby",
+      "lyrics": "nakotanmaru",
+      "composer": "PIKASONIC",
+      "arranger": "PIKASONIC"
+    },
+    {
+      "id": "music-char-hmsz-006-inst",
+      "title": "Kaisou Lullaby [Instrumental]",
+      "displayTitle": "Kaisou Lullaby [Instrumental]",
+      "lyrics": "nakotanmaru",
+      "composer": "PIKASONIC",
+      "arranger": "PIKASONIC"
     }
   ]
 }

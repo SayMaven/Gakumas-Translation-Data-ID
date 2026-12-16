@@ -6659,7 +6659,7 @@
     },
     {
       "id": "mission-research-event-007-mission_8",
-      "name": "Selesaikan Produce setelah mendapatkan Skill Card \"Dreamy Lips\""
+      "name": "Selesaikan Produce setelah mendapatkan Skill Card \"Bibir Menawan\""
     },
     {
       "id": "mission-research-event-007-mission_9",
@@ -15260,6 +15260,742 @@
     {
       "id": "achieve-i_card-ttmr-3-019-06",
       "name": "【Shirube】Tingkatkan Tahap Latihan Temari Tsukimura ke {threshold}"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_11",
+      "name": "Lulus Ujian Final {threshold} kali"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_12",
+      "name": "Tingkatkan Vocal Misuzu Hataya ke 1,000+ dan selesaikan Produce"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_13",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_14",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Lilja Katsuragi"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_16",
+      "name": "Selesaikan semua misi Hari ke-1"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_21",
+      "name": "Lulus Ujian Final {threshold} kali"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_22",
+      "name": "Tingkatkan Visual Lilja Katsuragi ke 1,000+ dan selesaikan Produce"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_23",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_24",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Lilja Katsuragi"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_26",
+      "name": "Selesaikan semua misi Hari ke-2"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_31",
+      "name": "Lulus Ujian Final {threshold} kali"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_32",
+      "name": "Lulus Ujian Final {threshold} kali saat mem-produce Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_33",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_34",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Lilja Katsuragi"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_36",
+      "name": "Selesaikan semua misi Hari ke-3"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_41",
+      "name": "Lulus Ujian Final {threshold} kali"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_42",
+      "name": "Lulus Ujian Final {threshold} kali saat mem-produce Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_43",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_44",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Lilja Katsuragi"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_46",
+      "name": "Selesaikan semua misi Hari ke-4"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_51",
+      "name": "Lulus Ujian Final {threshold} kali"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_52",
+      "name": "Lulus Ujian Final {threshold} kali saat mem-produce Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_53",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Misuzu Hataya"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_54",
+      "name": "Raih total {threshold} poin Penilaian Produce bersama Lilja Katsuragi"
+    },
+    {
+      "id": "mission-highscorerush-event-017-mission_56",
+      "name": "Selesaikan semua misi Hari ke-5"
+    },
+    {
+      "id": "mission-refine_plan1-001-001",
+      "name": "Lewati {threshold} Seksi TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-002",
+      "name": "Di Sense Musim 0, dapatkan total {threshold} Skill Card \"Ekspresi α\""
+    },
+    {
+      "id": "mission-refine_plan1-001-003",
+      "name": "Di Sense Musim 0, dapatkan total {threshold} Skill Card \"Penilaian α\""
+    },
+    {
+      "id": "mission-refine_plan1-001-004",
+      "name": "Di Sense Musim 0, dapatkan total {threshold} Skill Card \"Adaptasi α\""
+    },
+    {
+      "id": "mission-refine_plan1-001-005",
+      "name": "Di Sense Musim 0, dapatkan total {threshold} Skill Card \"Penguasaan α\""
+    },
+    {
+      "id": "mission-refine_plan1-001-006",
+      "name": "Di Sense Musim 0, dapatkan total {threshold} Skill Card \"Keahlian α\""
+    },
+    {
+      "id": "mission-refine_plan1-001-007",
+      "name": "Di Sense Musim 0, dapatkan total {threshold} Skill Card \"Penyempurnaan α\""
+    },
+    {
+      "id": "mission-refine_plan1-001-008",
+      "name": "Gunakan {threshold} P-Point di TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-009",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-010",
+      "name": "Dapatkan total {threshold} P-Drink di TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-011",
+      "name": "Dapatkan total {threshold} P-Item di TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-012",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-013",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-amao-001",
+      "name": "Bersama Mao Arimura, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-amao-002",
+      "name": "Bersama Mao Arimura, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-atbm-001",
+      "name": "Bersama Tsubame Amaya, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-atbm-002",
+      "name": "Bersama Tsubame Amaya, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-fktn-001",
+      "name": "Bersama Kotone Fujita, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-fktn-002",
+      "name": "Bersama Kotone Fujita, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hkne-001",
+      "name": "Bersama Kanae Hiwatari, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hkne-002",
+      "name": "Bersama Kanae Hiwatari, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hmsz-001",
+      "name": "Bersama Misuzu Hataya, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hmsz-002",
+      "name": "Bersama Misuzu Hataya, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hrnm-001",
+      "name": "Bersama Rinami Himesaki, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hrnm-002",
+      "name": "Bersama Rinami Himesaki, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hski-001",
+      "name": "Bersama Saki Hanami, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hski-002",
+      "name": "Bersama Saki Hanami, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hume-001",
+      "name": "Bersama Ume Hanami, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-hume-002",
+      "name": "Bersama Ume Hanami, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-jsna-001",
+      "name": "Bersama Sena Juo, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-jsna-002",
+      "name": "Bersama Sena Juo, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kcna-001",
+      "name": "Bersama China Kuramoto, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kcna-002",
+      "name": "Bersama China Kuramoto, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kllj-001",
+      "name": "Bersama Lilja Katsuragi, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-kllj-002",
+      "name": "Bersama Lilja Katsuragi, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-shro-001",
+      "name": "Bersama Hiro Shinosawa, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-shro-002",
+      "name": "Bersama Hiro Shinosawa, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ssmk-001",
+      "name": "Bersama Sumika Shiun, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ssmk-002",
+      "name": "Bersama Sumika Shiun, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ttmr-001",
+      "name": "Bersama Temari Tsukimura, selesaikan Seksi 4 TOPS Sense Musim 0 dan raih Rank 7"
+    },
+    {
+      "id": "mission-refine_plan1-001-idol-ttmr-002",
+      "name": "Bersama Temari Tsukimura, selesaikan Seksi 6 TOPS dan raih Rank 5\n【Syarat】Produce Idol Plan Sense"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-01",
+      "name": "【Kaisou Lullaby】Lulus Ujian Akhir saat mem-produce Misuzu Hataya"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-02",
+      "name": "【Kaisou Lullaby】Tingkatkan Training Level Misuzu Hataya ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-03",
+      "name": "【Kaisou Lullaby】Raih evaluasi A+ atau lebih tinggi sebanyak {threshold} kali saat mem-produce Misuzu Hataya"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-04",
+      "name": "【Kaisou Lullaby】Tingkatkan Training Level Misuzu Hataya ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-05",
+      "name": "【Kaisou Lullaby】Tingkatkan Training Level Misuzu Hataya ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-06",
+      "name": "【Kaisou Lullaby】Tingkatkan Training Level Misuzu Hataya ke {threshold}"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Mao Arimura"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Tsubame Amaya"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Kotone Fujita"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Kanae Hiwatari"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Misuzu Hataya"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Rinami Himesaki"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Saki Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Ume Hanami"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Sena Juo"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama China Kuramoto"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Lilja Katsuragi"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Hiro Shinosawa"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Sumika Shiun"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-001",
+      "name": "Lewati {threshold} Seksi di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-002",
+      "name": "Gunakan {threshold} P-Point di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-003",
+      "name": "Dapatkan total {threshold} Skill Card di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-004",
+      "name": "Gunakan Skill Card {threshold} kali di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-005",
+      "name": "Gunakan P-Drink {threshold} kali di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-006",
+      "name": "Dapatkan total {threshold} P-Item di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-007",
+      "name": "Kustomisasi Skill Card {threshold} kali di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-008",
+      "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Temari Tsukimura"
     }
   ]
 }

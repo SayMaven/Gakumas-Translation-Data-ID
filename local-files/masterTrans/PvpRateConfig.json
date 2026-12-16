@@ -232,6 +232,10 @@
     {
       "id": "pvp_rate_config-57",
       "description": "S57"
+    },
+    {
+      "id": "pvp_rate_config-58",
+      "description": "S58"
     }
   ]
 }

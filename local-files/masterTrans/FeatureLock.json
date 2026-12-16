@@ -88,6 +88,12 @@
       "name": "TOPS",
       "description": "TOPS telah terbuka",
       "routeDescription": "Dapat dilihat di menu TOPS pada Contest"
+    },
+    {
+      "tutorialType": "TutorialType_GradeMission",
+      "name": "Achievement\nP-Rating",
+      "description": "Achievement P-Rating \ntelah terbuka",
+      "routeDescription": "Dapat dilihat dari menu Misi Normal"
     }
   ]
 }

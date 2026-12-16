@@ -1129,6 +1129,15 @@
       "description": "Tarik dengan Tiket",
       "appealText": "",
       "highAppealText": ""
+    },
+    {
+      "id": "gasha_button-01110-wednesday-001-ticket-01",
+      "order": 1,
+      "name": "Tarik dengan Tiket",
+      "description": "Tarik dengan Tiket",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
     }
   ]
 }

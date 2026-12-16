@@ -1192,6 +1192,34 @@
     {
       "id": "mission-group-research-event-011",
       "name": "Seminar Asari 011"
+    },
+    {
+      "id": "dearness_normal-mission_hkne_01",
+      "name": "Misi Idol: Kanae"
+    },
+    {
+      "id": "mission_group-refine-refine_plan1-001",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_1",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_2",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_3",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_4",
+      "name": ""
+    },
+    {
+      "id": "mission-group-highscorerush-event-017_5",
+      "name": ""
     }
   ]
 }

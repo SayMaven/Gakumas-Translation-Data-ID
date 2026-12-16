@@ -1098,7 +1098,7 @@
     {
       "id": "costume_head_hume-hair-0009",
       "name": "Pita Besar",
-      "description": "Diperoleh dari Premium Mission Pass Desember 2025"
+      "description": "Diperoleh dari Premium Mission Pass Desember 2025, dll."
     },
     {
       "id": "costume_head_hume-hair-0020",
@@ -1408,7 +1408,7 @@
     {
       "id": "costume_head_kcna-hair-0009",
       "name": "Pita Besar",
-      "description": "Diperoleh dari Premium Mission Pass Desember 2025"
+      "description": "Diperoleh dari Premium Mission Pass Desember 2025, dll."
     },
     {
       "id": "costume_head_kcna-hair-0013",
@@ -1763,7 +1763,7 @@
     {
       "id": "costume_head_shro-hair-0009",
       "name": "Pita Besar",
-      "description": "Diperoleh dari Premium Mission Pass Desember 2025"
+      "description": "Diperoleh dari Premium Mission Pass Desember 2025, dll."
     },
     {
       "id": "costume_head_shro-hair-0011",
@@ -2289,6 +2289,16 @@
       "id": "costume_head_hkne-hair-0042",
       "name": "Jet-black brilliance",
       "description": "Selesaikan Stage 25 Idol Road Kanae Hiwatari"
+    },
+    {
+      "id": "costume_head_hmsz-cstm-0167",
+      "name": "Kaisou Lullaby",
+      "description": "【Kaisou Lullaby】Dapatkan Misuzu Hataya"
+    },
+    {
+      "id": "costume_head_hmsz-cstm-0168",
+      "name": "Kaisou Lullaby",
+      "description": "【Kaisou Lullaby】Diperoleh dengan mencapai Potential Bloom Tahap 4 Misuzu Hataya"
     }
   ]
 }

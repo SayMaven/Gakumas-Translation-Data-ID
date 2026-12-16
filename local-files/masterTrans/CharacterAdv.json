@@ -134,6 +134,11 @@
       "characterId": "ttmr",
       "name": "Temari Tsukimura",
       "regexp": "Temari$"
+    },
+    {
+      "characterId": "prkr",
+      "name": "Rinha Kaya",
+      "regexp": "_prkr_"
     }
   ]
 }
