@@ -372,6 +372,18 @@
     {
       "type": "ProduceEffectType_ShopProduceCardPriceDiscountMultiplePermanent",
       "name": "Diskon Skill Card Konsultasi"
+    },
+    {
+      "type": "ProduceEffectType_VocalPermilAddition",
+      "name": "Pengali Skor Vocal Naik"
+    },
+    {
+      "type": "ProduceEffectType_DancePermilAddition",
+      "name": "Pengali Skor Dance Naik"
+    },
+    {
+      "type": "ProduceEffectType_VisualPermilAddition",
+      "name": "Pengali Skor Visual Naik"
     }
   ]
 }
