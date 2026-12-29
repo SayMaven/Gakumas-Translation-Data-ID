@@ -7874,6 +7874,66 @@
       "id": "achieve-p_idol-ttmr-refine-008",
       "name": "Misi Selesai",
       "description": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-01",
+      "name": "Realita Bagaikan Mimpi",
+      "description": "【Ibara no Michi】Lulus Ujian Akhir saat mem-produce Kotone Fujita"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-02",
+      "name": "Ibara no Michi",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-03",
+      "name": "Akan Kubalas Dua Kali Lipat",
+      "description": "【Ibara no Michi】Raih evaluasi A+ atau lebih tinggi sebanyak {threshold} kali saat mem-produce Kotone Fujita"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-04",
+      "name": "Ibara no Michi+",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-05",
+      "name": "Ibara no Michi++",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-06",
+      "name": "Ibara no Michi+++",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-01",
+      "name": "Mimpi yang Terwujud, Masih Ada",
+      "description": "【Ibara no Michi】Lulus Ujian Akhir saat mem-produce Ume Hanami"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-02",
+      "name": "Ibara no Michi",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-03",
+      "name": "Pasti Kubuat Semua Terpikat!",
+      "description": "【Ibara no Michi】Raih evaluasi A+ atau lebih tinggi sebanyak {threshold} kali saat mem-produce Ume Hanami"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-04",
+      "name": "Ibara no Michi+",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-05",
+      "name": "Ibara no Michi++",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-06",
+      "name": "Ibara no Michi+++",
+      "description": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
     }
   ]
 }

@@ -204,6 +204,11 @@
       "id": "highscorerush-event-017_box_01_button",
       "name": "Tarik",
       "description": "Tarik"
+    },
+    {
+      "id": "coin_gasha_button-tvcm-001",
+      "name": "Tarik 1x",
+      "description": "Tarik 1x"
     }
   ]
 }

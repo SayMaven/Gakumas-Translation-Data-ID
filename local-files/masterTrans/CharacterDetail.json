@@ -1170,6 +1170,12 @@
       "type": "CharacterDetailType_Hobby",
       "order": 13,
       "content": "Melayani China, mengelola Fan Club China"
+    },
+    {
+      "characterId": "atbm",
+      "type": "CharacterDetailType_Introduction",
+      "order": 15,
+      "content": "Wakil Ketua OSIS Akademi Hatsuboshi dengan kemampuan peringkat kedua di seluruh sekolah.\nBerharga diri tinggi, tegas pada diri sendiri maupun orang lain, namun sangat perhatian.\nSecara terbuka menyatakan dirinya rival \"Prima Stella\", Sena Juo."
     }
   ]
 }

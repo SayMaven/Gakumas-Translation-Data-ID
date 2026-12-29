@@ -15996,6 +15996,122 @@
     {
       "id": "achieve-p_idol-ttmr-refine-008",
       "name": "Selesaikan {threshold} misi yang muncul saat Lesson dan Ujian di TOPS bersama Temari Tsukimura"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-01",
+      "name": "【Ibara no Michi】Lulus Ujian Akhir saat mem-produce Kotone Fujita"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-02",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-03",
+      "name": "【Ibara no Michi】Raih evaluasi A+ atau lebih tinggi sebanyak {threshold} kali saat mem-produce Kotone Fujita"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-04",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-05",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-06",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Kotone Fujita ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-01",
+      "name": "【Ibara no Michi】Lulus Ujian Akhir saat mem-produce Ume Hanami"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-02",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-03",
+      "name": "【Ibara no Michi】Raih evaluasi A+ atau lebih tinggi sebanyak {threshold} kali saat mem-produce Ume Hanami"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-04",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-05",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-06",
+      "name": "【Ibara no Michi】Tingkatkan Training Level Ume Hanami ke {threshold}"
+    },
+    {
+      "id": "hidden_mission-view-gasha-01120-select-pickup-001",
+      "name": "Tarik {threshold}x Gasha Perayaan Tayang TVCM STEP3 Pasti Dapat Pick-Up Pilihan"
+    },
+    {
+      "id": "hidden_mission-view-gasha-200limit-select-pickup-003",
+      "name": "Tarik {threshold}x Gasha Perayaan Tahun Baru! SSR 1,5x! Pick-Up Pilihan Khusus Unit"
+    },
+    {
+      "id": "mission-story-event-032-mission_1",
+      "name": "Login selama {threshold} hari"
+    },
+    {
+      "id": "mission-story-event-032-mission_2",
+      "name": "Lulus Ujian Akhir sebanyak {threshold} kali"
+    },
+    {
+      "id": "mission-story-event-032-mission_3",
+      "name": "Raih total evaluasi Produce sebesar {threshold}"
+    },
+    {
+      "id": "mission-story-event-032-mission_4",
+      "name": "Tukar item di Konsultasi Produce sebanyak {threshold} kali"
+    },
+    {
+      "id": "mission-story-event-032-mission_5",
+      "name": "Gunakan P-Drink sebanyak {threshold} kali"
+    },
+    {
+      "id": "mission-story-event-032-mission_6",
+      "name": "Selesaikan Lesson SP sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_1",
+      "name": "Lulus Ujian Akhir sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_2",
+      "name": "Kumpulkan koin"
+    },
+    {
+      "id": "panel_mission-event-014-mission_3",
+      "name": "Login selama {threshold} hari"
+    },
+    {
+      "id": "panel_mission-event-014-mission_4",
+      "name": "Mulai Pekerjaan sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_5",
+      "name": "Lulus Ujian Akhir sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_6",
+      "name": "Tukar di Toko Penukaran Koin sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_7",
+      "name": "Tarik Gasha Koin sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_8",
+      "name": "Tantang Arena sebanyak {threshold} kali"
+    },
+    {
+      "id": "panel_mission-event-014-mission_9",
+      "name": "Lulus Ujian Akhir sebanyak {threshold} kali"
     }
   ]
 }

@@ -1138,6 +1138,69 @@
       "appealText": "",
       "highAppealText": "",
       "bottomAppealText": ""
+    },
+    {
+      "id": "gasha-ticket-ssr-idol-livetour_button-01",
+      "order": 1,
+      "name": "Tarik dengan Tiket Gacha Pasti SSR P-Idol Terbatas Tur",
+      "description": "1x Tarik Pasti SSR P-Idol Terbatas Tur",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha-ticket-ssr-support-livetour_button-01",
+      "order": 1,
+      "name": "Tarik dengan Tiket Gacha Pasti SSR Support Card Terbatas Tur",
+      "description": "1x Tarik Pasti SSR Support Card Terbatas Tur",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button-01120-wednesday-001-ticket-01",
+      "order": 1,
+      "name": "Tarik dengan Tiket",
+      "description": "Tarik dengan Tiket",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button-continuous-003",
+      "order": 2,
+      "name": "Tarik dengan Item",
+      "description": "Gacha Tanpa Batas",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button_01120-select-pickup-001",
+      "order": 1,
+      "name": "Gasha 10x Berbayar",
+      "description": "Gasha 10x Berbayar",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": "Sisa {0}x"
+    },
+    {
+      "id": "gasha_button_01120-ssr-50-001",
+      "order": 1,
+      "name": "Tarik 1x",
+      "description": "Gasha 1x Berbayar",
+      "appealText": "Hanya 1x",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_ticket_ssr_button-13",
+      "order": 1,
+      "name": "Tarik dengan Tiket Gacha Pasti SSR Perayaan Tahun Baru",
+      "description": "1x Tarik Pasti SSR",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
     }
   ]
 }
