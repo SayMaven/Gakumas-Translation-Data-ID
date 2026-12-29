@@ -2542,6 +2542,66 @@
       "name": "Sertifikat TOPS",
       "description": "Item yang digunakan di Toko Penukaran TOPS",
       "acquisitionRouteDescription": "Misi TOPS"
+    },
+    {
+      "id": "item-gacha-coin-tvcm-001",
+      "name": "Koin Perayaan Tayang TVCM",
+      "description": "Item untuk digunakan pada Gacha Koin Perayaan Tayang TVCM",
+      "acquisitionRouteDescription": "Produce, dll."
+    },
+    {
+      "id": "item-gasha_200limit-exchange-03",
+      "name": "Tiket Tukar Perayaan Tahun Baru",
+      "description": "Kumpulkan 20 lembar untuk menukar P-Idol atau Support Card di Toko Penukaran Item",
+      "acquisitionRouteDescription": "Gasha Perayaan Tahun Baru! SSR 1,5x! Pick-Up Pilihan Khusus Unit"
+    },
+    {
+      "id": "item-gashaticket-new-wednesday-26-1230-1",
+      "name": "Tiket Gacha Rabu Gakumas",
+      "description": "Tiket untuk digunakan pada Gacha Rabu Gakumas",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-fix_13",
+      "name": "Tiket Gacha Pasti SSR Perayaan Tahun Baru",
+      "description": "Tiket untuk digunakan pada Gacha Pasti SSR Perayaan Tahun Baru",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-idol-livetour-fix_1",
+      "name": "Tiket Gacha Pasti SSR P-Idol Terbatas Tur",
+      "description": "Tiket untuk digunakan pada Gacha Pasti SSR P-Idol Terbatas Tur",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-support-livetour-fix_1",
+      "name": "Tiket Gacha Pasti SSR Support Card Terbatas Tur",
+      "description": "Tiket untuk digunakan pada Gacha Pasti SSR Support Card Terbatas Tur",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-medal-story-event-032",
+      "name": "Tiket Undian Undangan",
+      "description": "Item untuk menukar berbagai hadiah di Toko Penukaran Event",
+      "acquisitionRouteDescription": "Produce, dll."
+    },
+    {
+      "id": "item-piece-idol_fktn-3-018",
+      "name": "Piece [Garakuta Road] Kotone Fujita",
+      "description": "Item untuk Talent Bloom dan membuka P-Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
+    },
+    {
+      "id": "item-piece-idol_hume-3-020",
+      "name": "Piece [Garakuta Road] Ume Hanami",
+      "description": "Item untuk Talent Bloom dan membuka P-Idol",
+      "acquisitionRouteDescription": "Gacha, dll."
+    },
+    {
+      "id": "item_gacha-coin-continuous-003",
+      "name": "Koin Gacha Tanpa Batas Perayaan Tayang TVCM",
+      "description": "Koin untuk digunakan pada Gacha Tanpa Batas Perayaan Tayang TVCM",
+      "acquisitionRouteDescription": "Bonus Login Perayaan Tayang TVCM, Gacha Koin Perayaan Tayang TVCM, dll."
     }
   ]
 }

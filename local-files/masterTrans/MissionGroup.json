@@ -1220,6 +1220,14 @@
     {
       "id": "mission-group-highscorerush-event-017_5",
       "name": ""
+    },
+    {
+      "id": "mission-group-story-event-032",
+      "name": "Misi Story Event 015"
+    },
+    {
+      "id": "panel_mission-event-014-group_1",
+      "name": "Grup Misi Panel 1"
     }
   ]
 }

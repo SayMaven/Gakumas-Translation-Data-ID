@@ -583,7 +583,7 @@
     {
       "id": "costume_head_hmsz-hair-0009",
       "name": "Pita Besar",
-      "description": "Diperoleh dari Premium Mission Pass Januari 2026"
+      "description": "Diperoleh dari Premium Mission Pass Januari 2026, dll."
     },
     {
       "id": "costume_head_hmsz-hair-0021",
@@ -1573,7 +1573,7 @@
     {
       "id": "costume_head_kllj-hair-0009",
       "name": "Pita Besar",
-      "description": "Diperoleh dari Premium Mission Pass Januari 2026"
+      "description": "Diperoleh dari Premium Mission Pass Januari 2026, dll."
     },
     {
       "id": "costume_head_kllj-hair-0018",
@@ -1893,7 +1893,7 @@
     {
       "id": "costume_head_ssmk-hair-0009",
       "name": "Pita Besar",
-      "description": "Diperoleh dari Premium Mission Pass Januari 2026"
+      "description": "Diperoleh dari Premium Mission Pass Januari 2026, dll."
     },
     {
       "id": "costume_head_ssmk-hair-0010",
@@ -2299,6 +2299,41 @@
       "id": "costume_head_hmsz-cstm-0168",
       "name": "Kaisou Lullaby",
       "description": "【Kaisou Lullaby】Diperoleh dengan mencapai Potential Bloom Tahap 4 Misuzu Hataya"
+    },
+    {
+      "id": "costume_head_fktn-cstm-0136",
+      "name": "Garakuta Road",
+      "description": "Peroleh 【Garakuta Road】 Kotone Fujita"
+    },
+    {
+      "id": "costume_head_fktn-cstm-0137",
+      "name": "Garakuta Road",
+      "description": "Talent Bloom Tahap 4 【Garakuta Road】 Kotone Fujita"
+    },
+    {
+      "id": "costume_head_hmsz-hair-0039",
+      "name": "Pita Imut",
+      "description": "Diperoleh dari Premium Mission Pass Januari 2027"
+    },
+    {
+      "id": "costume_head_hume-cstm-0136",
+      "name": "Garakuta Road",
+      "description": "Peroleh 【Garakuta Road】 Ume Hanami"
+    },
+    {
+      "id": "costume_head_hume-cstm-0137",
+      "name": "Garakuta Road",
+      "description": "Talent Bloom Tahap 4 【Garakuta Road】 Ume Hanami"
+    },
+    {
+      "id": "costume_head_kllj-hair-0039",
+      "name": "Pita Imut",
+      "description": "Diperoleh dari Premium Mission Pass Januari 2027"
+    },
+    {
+      "id": "costume_head_ssmk-hair-0039",
+      "name": "Pita Imut",
+      "description": "Diperoleh dari Premium Mission Pass Januari 2027"
     }
   ]
 }

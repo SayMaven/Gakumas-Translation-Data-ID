@@ -19122,6 +19122,66 @@
       "id": "p_story-s_card-3-0118-03",
       "title": "Minggu Depan Bersama Lagi, Ya",
       "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-fktn-3-018-01",
+      "title": "Garakuta Road Ep.1",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-fktn-3-018-02",
+      "title": "Garakuta Road Ep.2",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-fktn-3-018-03",
+      "title": "Garakuta Road Ep.3",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-hume-3-020-01",
+      "title": "Garakuta Road Ep.1",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-hume-3-020-02",
+      "title": "Garakuta Road Ep.2",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-hume-3-020-03",
+      "title": "Garakuta Road Ep.3",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0119-01",
+      "title": "Tidur Pulas, Kesempatan Bagus untuk Usil",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0119-02",
+      "title": "Serangan Balik \"Imut\"",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0119-03",
+      "title": "Camilan yang Bikin Senang Sekaligus Malu",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0137-01",
+      "title": "...Kita Berdua Mirip?",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0137-02",
+      "title": "Selera Kita Juga Mirip?",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0137-03",
+      "title": "Kerja Sama Kompak Duo Serupa",
+      "produceEventHintProduceConditionDescriptions": []
     }
   ]
 }

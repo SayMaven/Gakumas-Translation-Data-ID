@@ -1272,6 +1272,102 @@
     {
       "id": "shop_pass_item-0032",
       "name": "Mission Pass Premium Desember 2026"
+    },
+    {
+      "id": "shop_costume_amao-cstm-0196",
+      "name": "Baju Rumah Lembut (Mao Arimura)"
+    },
+    {
+      "id": "shop_costume_atbm-cstm-0196",
+      "name": "Baju Rumah Lembut (Tsubame Amaya)"
+    },
+    {
+      "id": "shop_costume_costume_head_hmsz-hair-0009",
+      "name": "Pita Besar (Misuzu Hataya)"
+    },
+    {
+      "id": "shop_costume_costume_head_kllj-hair-0009",
+      "name": "Pita Besar (Lilja Katsuragi)"
+    },
+    {
+      "id": "shop_costume_costume_head_ssmk-hair-0009",
+      "name": "Pita Besar (Sumika Shiun)"
+    },
+    {
+      "id": "shop_costume_fktn-cstm-0196",
+      "name": "Baju Rumah Lembut (Kotone Fujita)"
+    },
+    {
+      "id": "shop_costume_hkne-cstm-0196",
+      "name": "Baju Rumah Lembut (Kanae Hiwatari)"
+    },
+    {
+      "id": "shop_costume_hmsz-cstm-0196",
+      "name": "Baju Rumah Lembut (Misuzu Hataya)"
+    },
+    {
+      "id": "shop_costume_hrnm-cstm-0196",
+      "name": "Baju Rumah Lembut (Rinami Himesaki)"
+    },
+    {
+      "id": "shop_costume_hski-cstm-0196",
+      "name": "Baju Rumah Lembut (Saki Hanami)"
+    },
+    {
+      "id": "shop_costume_hume-cstm-0196",
+      "name": "Baju Rumah Lembut (Ume Hanami)"
+    },
+    {
+      "id": "shop_costume_jsna-cstm-0196",
+      "name": "Baju Rumah Lembut (Sena Juo)"
+    },
+    {
+      "id": "shop_costume_kcna-cstm-0196",
+      "name": "Baju Rumah Lembut (China Kuramoto)"
+    },
+    {
+      "id": "shop_costume_kllj-cstm-0196",
+      "name": "Baju Rumah Lembut (Lilja Katsuragi)"
+    },
+    {
+      "id": "shop_costume_shro-cstm-0196",
+      "name": "Baju Rumah Lembut (Hiro Shinosawa)"
+    },
+    {
+      "id": "shop_costume_ssmk-cstm-0196",
+      "name": "Baju Rumah Lembut (Sumika Shiun)"
+    },
+    {
+      "id": "shop_costume_ttmr-cstm-0196",
+      "name": "Baju Rumah Lembut (Temari Tsukimura)"
+    },
+    {
+      "id": "shop_jewel_item-0043",
+      "name": "【Promo 1x Tayang TVCM!】 12.300 Jewel"
+    },
+    {
+      "id": "shop_jewel_item-0044",
+      "name": "【Promo 1x Tayang TVCM!】 6.000 Jewel"
+    },
+    {
+      "id": "shop_pack_item-0078",
+      "name": "Paket Hemat Latihan Perayaan Tayang TVCM A"
+    },
+    {
+      "id": "shop_pack_item-0079",
+      "name": "Paket Hemat Latihan Perayaan Tayang TVCM B"
+    },
+    {
+      "id": "shop_pack_item-newyear_2500_03",
+      "name": "Paket Fukubukuro 2027 Silver"
+    },
+    {
+      "id": "shop_pack_item-newyear_5000_03",
+      "name": "Paket Fukubukuro 2027 Gold"
+    },
+    {
+      "id": "shop_pass_item-0033",
+      "name": "Premium Mission Pass Januari 2027"
     }
   ]
 }
